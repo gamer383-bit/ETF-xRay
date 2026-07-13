@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>제약바이오, 특허 절벽 위에서 벌어지는 자리 뺏기 — 인뎁스 리서치 (2026-07-03)</title>
+<style>
+:root{
+  --orange:#F58220; --navy:#043B72; --gold:#F0B26B; --sky:#00A9CE; --blue:#0086B8;
+  --lblue:#8DC8E8; --gray:#84888B; --terra:#AE634E; --dorange:#CB6015;
+  --pos:#27AE60; --neg:#E74C3C; --bg:#F8F9FA;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"KoPub돋움체_Pro Medium","KoPubDotum Medium","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+ background:var(--bg);color:#2b2f33;line-height:1.85;font-size:15.5px;
+ word-break:keep-all;overflow-wrap:break-word;}
+th,td,p,li,div{word-break:keep-all;overflow-wrap:break-word;}
+strong,b,th{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-weight:normal;}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px 70px;}
+/* 표지 */
+.cover{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 55%,var(--sky) 100%);color:#fff;
+ border-radius:0 0 22px 22px;padding:70px 56px 54px;margin-bottom:34px;}
+.cover .kicker{font-size:.85em;letter-spacing:.22em;color:var(--gold);margin-bottom:14px;}
+.cover h1{font-size:2.5em;line-height:1.3;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;margin-bottom:10px;}
+.cover .subtitle{display:block;font-size:1.15em;color:#cfe7f5;margin-bottom:22px;}
+.cover .meta{font-size:.9em;color:#b9d8ec;border-top:1px solid rgba(255,255,255,.25);padding-top:16px;margin-bottom:18px;}
+.cover .hook-line{font-size:1.12em;background:rgba(255,255,255,.12);border-left:5px solid var(--orange);padding:14px 20px;border-radius:8px;}
+/* 섹션 */
+.section-no{color:var(--orange);font-size:.82em;letter-spacing:.16em;margin:52px 0 4px;}
+h2{color:var(--navy);font-size:1.55em;border-bottom:3px solid var(--orange);padding-bottom:9px;margin-bottom:20px;
+ font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;line-height:1.4;}
+h3{color:var(--blue);font-size:1.15em;margin:30px 0 12px;}
+p{margin-bottom:14px;}
+/* 테이블 */
+table{width:100%;border-collapse:collapse;background:#fff;margin:16px 0 22px;font-size:.9em;
+ box-shadow:0 2px 10px rgba(4,59,114,.08);border-radius:10px;overflow:hidden;}
+th{background:var(--navy);color:#fff;padding:10px 12px;text-align:left;line-height:1.5;}
+td{padding:9px 12px;border-bottom:1px solid #eef1f4;vertical-align:top;}
+tr:hover td{background:#f2f8fc;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.up{color:var(--neg);} .down{color:#1660C9;}
+/* 박스 */
+.metaphor-box{background:#FFF8E1;border-left:5px solid #FFB300;border-radius:8px;padding:16px 20px;margin:18px 0;}
+.metaphor-box .metaphor-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:#9a6b00;margin-bottom:6px;}
+.glossary-float{float:right;width:290px;background:#fff;border:1px solid var(--lblue);border-radius:12px;
+ padding:16px 18px;margin:6px 0 16px 22px;font-size:.85em;box-shadow:0 2px 8px rgba(4,59,114,.08);}
+.glossary-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:var(--navy);margin-bottom:8px;}
+.glossary-item{padding:6px 0;border-bottom:1px dashed #e3e9ee;line-height:1.6;}
+.glossary-item:last-child{border-bottom:none;}
+.glossary-item strong{color:var(--dorange);display:block;}
+.exec{background:#fff;border-left:6px solid var(--orange);border-radius:10px;padding:18px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(4,59,114,.08);}
+.exec .exec-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:var(--navy);margin-bottom:8px;}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0;}
+.vs{background:#fff;border-radius:10px;padding:16px 20px;box-shadow:0 2px 10px rgba(4,59,114,.08);}
+.vs.bear{border-top:4px solid var(--terra);} .vs.bull{border-top:4px solid var(--sky);}
+.vs .t{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;margin-bottom:8px;}
+.vs.bear .t{color:var(--terra);} .vs.bull .t{color:var(--blue);}
+.svgbox{background:#fff;border-radius:12px;padding:18px;margin:18px 0 24px;box-shadow:0 2px 10px rgba(4,59,114,.08);overflow-x:auto;}
+.svgcap{font-size:.82em;color:var(--gray);text-align:center;margin-top:8px;}
+/* 인용/참고문헌 */
+.citation{display:inline;font-size:.72em;color:#2E75B6;vertical-align:super;cursor:pointer;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;}
+.citation:hover{color:#E74C3C;}
+.reference-item{font-size:.87em;padding:4px 0;border-bottom:1px dashed #e3e7ea;}
+.reference-item a{color:var(--blue);text-decoration:none;}
+.reference-item a:hover{color:var(--orange);}
+h3.refhead{color:var(--navy);margin-top:26px;}
+.transition{color:var(--gray);font-style:italic;margin:20px 0 0;}
+.section-divider{border:none;border-top:2px solid #dfe4e8;margin:46px 0 20px;}
+.disclaimer{font-size:.8em;color:var(--gray);line-height:1.75;}
+.clearfix::after{content:"";display:table;clear:both;}
+@media (max-width:780px){.glossary-float{float:none;width:100%;margin:14px 0;}.vsbox{grid-template-columns:1fr;}.cover{padding:44px 26px 38px;}.cover h1{font-size:1.8em;}}
+</style>
+</head>
+<body>
+<div class="cover">
+ <div class="wrap" style="padding:0;">
+  <div class="kicker">AI·퀀트 리서치 · IN-DEPTH RESEARCH</div>
+  <h1>제약바이오, 특허 절벽 위에서 벌어지는 자리 뺏기</h1>
+  <span class="subtitle">2028년, 157조 원의 매출이 절벽에서 떨어진다 — 그 빈자리를 K-바이오가 노린다</span>
+  <div class="meta">2026-07-03 · AI·퀀트 리서치 시니어 리서치 애널리스트 · 소스: 웹 교차검증 · 데이터 기준: 본문 각 표기</div>
+  <div class="hook-line">글로벌 제약사들이 만든 초대형 신약들의 특허가 2028년 전후로 무더기로 풀립니다. 시장은 이걸 "위기"라 부르지만, 누군가에겐 남의 밥그릇을 합법적으로 뺏을 수 있는 절호의 기회입니다. 그 누군가에 K-바이오가 포함되기 시작했습니다.</div>
+ </div>
+</div>
+<div class="wrap">
+
+<div class="section-no">01 · EXECUTIVE SUMMARY</div>
+<h2>1. Executive Summary — 30초 요약</h2>
+
+<p>이야기의 뼈대는 세 문장입니다. 첫째, 2028년 한 해에만 전 세계 처방약 매출의 약 6.9%, 금액으로 1,040억 달러(약 157조 원)어치 의약품의 특허가 만료 위험에 노출됩니다<span class="citation">[W2]</span>. 키트루다, 세마글루타이드(비만), 엘리퀴스 같은 초대형 신약들이 줄줄이 절벽 앞에 섰다는 뜻이죠. 둘째, 이 빈자리를 놓고 새로운 무기들 — 이중항체, ADC, RNAi, in-vivo CAR-T, 비만 대사약 — 이 자리 뺏기 전쟁을 벌이고 있고, 그 무기의 상당수를 한국 바이오텍이 쥐고 있습니다. 셋째, 그런데 한국 헬스케어 섹터의 5년 누적 수익률은 -17%로 미국(+23%)에 크게 뒤졌는데, 향후 3년 이익 성장률(EPS CAGR)은 한국 28%로 미국 18%를 압도합니다. 이익은 가장 빠르게 크는데 주가는 가장 싼, 그 괴리가 이 보고서의 출발점입니다.</p>
+
+<h3>커버리지 종목 한눈에 보기</h3>
+<table>
+<tr><th>구분</th><th>종목 (티커)</th><th>역할</th><th>핵심 한 줄</th></tr>
+<tr><td rowspan="4"><strong>국내</strong></td><td>삼성바이오로직스 (207940.KS)</td><td>CDMO 1위</td><td>누적 수주 21.4조 원, 5공장 2027년 램프업 — LOE 절벽의 "곡괭이 장수"</td></tr>
+<tr><td>셀트리온 (068270.KS)</td><td>바이오시밀러→신약</td><td>2038년까지 TAM 85조→408조 확장 계획, anti-FcRn 진입</td></tr>
+<tr><td>알테오젠 (196170.KQ)</td><td>SC 플랫폼</td><td>키트루다 SC 파트너, 특허 절벽 직접 수혜, ROE 60%+</td></tr>
+<tr><td>리가켐바이오 (141080.KQ)·한미약품 (128940.KS)</td><td>ADC·L/O</td><td>ADC 12건 83억 달러 기술이전, 한미 릴리 딜</td></tr>
+<tr><td rowspan="3"><strong>해외</strong></td><td>Eli Lilly (LLY) · Novo Nordisk (NVO)</td><td>비만 대사</td><td>마운자로+젭바운드 2026E 550억 달러, 비만 시장 지배</td></tr>
+<tr><td>AbbVie (ABBV)</td><td>LOE 극복 선례</td><td>휴미라 절벽을 스카이리치+린버크로 완전 상쇄</td></tr>
+<tr><td>Summit (SMMT) · argenx (ARGX)</td><td>이중항체·FcRn</td><td>이보네시맙 키트루다 대비 위험 49%↓, Vyvgart 연 41억 달러</td></tr>
+</table>
+
+<p class="transition">그럼 처음부터 시작하죠. "특허 절벽"이라는 게 대체 뭐길래, 위기와 기회가 동시에 온다는 걸까요?</p>
+
+<div class="section-no">02 · WHY NOW</div>
+<h2>2. 왜 지금 이 테마인가 — 절벽 아래로 157조 원이 떨어진다</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>LOE (특허 만료)</strong><span>Loss of Exclusivity. 신약의 독점 판매 권리가 끝나 복제약이 쏟아지는 시점.</span></div>
+ <div class="glossary-item"><strong>블록버스터</strong><span>연매출 10억 달러(약 1.4조 원)를 넘는 초대형 의약품.</span></div>
+ <div class="glossary-item"><strong>바이오시밀러</strong><span>특허 만료된 바이오의약품의 복제약. 화학 복제약보다 만들기 훨씬 어렵습니다.</span></div>
+ <div class="glossary-item"><strong>기술수출(L/O)</strong><span>License-out. 개발 중인 신약 권리를 글로벌 제약사에 파는 것. K-바이오의 주 수익원.</span></div>
+</div>
+
+<p>질문 하나로 시작하겠습니다. 세상에서 가장 많이 팔리는 약, 머크의 항암제 키트루다의 특허가 풀리면 무슨 일이 벌어질까요? 연 300억 달러 가까이 벌던 이 약의 매출이, 복제약이 등장하는 순간 절벽에서 뛰어내리듯 급락합니다. 그리고 이런 절벽이 키트루다 하나가 아닙니다. 대신증권에 따르면 <strong>2028년 한 해에만</strong> 전 세계 처방약 매출의 약 6.9%, 1,040억 달러(약 157조 원)어치가 특허 만료 위험에 노출됩니다<span class="citation">[W2]</span>. 2027~2029년이 이 절벽의 최대 집중 구간이고요.</p>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 만료되는 임대차 계약</div>
+ <p>블록버스터 신약을 "목 좋은 자리의 20년 독점 임대 매장"이라고 생각해 보세요. 특허란 그 독점 임대 계약입니다. 계약이 끝나면(=특허 만료) 같은 자리에 여러 경쟁 매장(복제약)이 우르르 들어와 가격을 후려칩니다. 원래 주인은 매출이 급감하죠. 그래서 제약사들은 계약 만료 전에 <strong>바로 옆에 더 좋은 신상 매장</strong>(차세대 신약)을 미리 지어둡니다. 애브비가 휴미라(류마티스 관절염 최대 매출약)의 만료를 스카이리치·린버크라는 두 신약으로 완벽히 메운 게 교과서적 사례입니다 — 이 둘의 합산 매출이 2022~2025년 60억 → 258억 달러로 4.3배 뛰며 공백을 완전히 상쇄했거든요.</p>
+</div>
+
+<p>그렇다면 이 절벽이 왜 "지금" 기회인가? 두 가지가 겹쳤기 때문입니다. 첫째, 절벽을 메울 <strong>후기 파이프라인이 역대 최대</strong>입니다. 글로벌 임상 3상 약물이 1,478개로 사상 최고치, 2상도 3,913개로 최대 수준이에요. 자리를 뺏으러 온 도전자들이 이렇게 많았던 적이 없습니다. 둘째, 그 도전자 중에 <strong>한국 기업이 대거 포함</strong>됐습니다. 삼성바이오로직스는 그 신약들을 대신 만들어주는 CDMO(위탁개발생산)로, 알테오젠·리가켐·한미는 신약 기술 자체를 파는 L/O로 절벽 경제에 올라탔죠.</p>
+
+<p>그런데 한국 바이오 주가는 아직 이 스토리를 반영하지 못했습니다. 대신증권 분석으로 한국 헬스케어 섹터의 5년 누적 수익률은 -17%로, 미국(+23.3%)·글로벌(+11.2%)에 크게 뒤집니다. 그런데 향후 3년 EPS CAGR은 한국 28% vs 미국 18% vs 글로벌 16% — 이익 성장은 가장 빠른데 주가는 가장 부진한, 전형적인 저평가 구간입니다. 실제로 2026년 6월 넷째 주엔 반도체가 과열 우려로 급락하는 사이 바이오가 반사이익으로 급등했습니다. 삼성증권 테마 트래커 기준 생명과학 장비 +10.6%, GLP-1(비만) 수혜 +9.8%, 바이오테크 +7.8%가 주간 상위 테마를 점령했죠.</p>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">특허 절벽 — 2027~2029 집중 만료와 도전자들의 자리 뺏기</text>
+ <line x1="70" y1="210" x2="880" y2="210" stroke="#84888B" stroke-width="2"/>
+ <rect x="110" y="90" width="90" height="120" fill="#8DC8E8" rx="4"/><text x="155" y="82" text-anchor="middle" font-size="12" fill="#0086B8" font-weight="bold">낮음</text><text x="155" y="230" text-anchor="middle" font-size="12">2026</text>
+ <rect x="250" y="70" width="90" height="140" fill="#F0B26B" rx="4"/><text x="295" y="62" text-anchor="middle" font-size="12" fill="#CB6015" font-weight="bold">상승</text><text x="295" y="230" text-anchor="middle" font-size="12">2027</text>
+ <rect x="390" y="40" width="90" height="170" fill="#F58220" rx="4"/><text x="435" y="32" text-anchor="middle" font-size="13" fill="#CB6015" font-weight="bold">$104B 절벽</text><text x="435" y="230" text-anchor="middle" font-size="12" fill="#E74C3C">2028 정점</text>
+ <rect x="530" y="65" width="90" height="145" fill="#F0B26B" rx="4"/><text x="575" y="57" text-anchor="middle" font-size="12" fill="#CB6015" font-weight="bold">지속</text><text x="575" y="230" text-anchor="middle" font-size="12">2029</text>
+ <text x="435" y="255" text-anchor="middle" font-size="11" fill="#E74C3C">전 세계 처방약 매출의 6.9%가 만료 위험 [R-대신][W2]</text>
+ <rect x="670" y="70" width="200" height="130" rx="10" fill="#EFF7EC" stroke="#27AE60" stroke-width="2"/>
+ <text x="770" y="94" text-anchor="middle" font-size="13" fill="#1e7e46" font-weight="bold">빈자리를 노리는 무기</text>
+ <text x="770" y="118" text-anchor="middle" font-size="11.5" fill="#2b2f33">이중항체 · ADC · RNAi</text>
+ <text x="770" y="140" text-anchor="middle" font-size="11.5" fill="#2b2f33">in-vivo CAR-T · 비만약</text>
+ <text x="770" y="166" text-anchor="middle" font-size="11.5" fill="#2b2f33">3상 파이프라인 1,478개</text>
+ <text x="770" y="186" text-anchor="middle" font-size="11" fill="#84888B">= 역대 최대 [R-대신]</text>
+</svg>
+<div class="svgcap">절벽은 위기이자, 새 무기를 가진 자에겐 남의 매출을 합법적으로 가져올 기회입니다. K-바이오는 CDMO(대신 만들기)와 L/O(기술 팔기) 두 길로 이 경제에 올라탔습니다.</div>
+</div>
+
+<p class="transition">그럼 그 "새 무기"들이 정확히 뭘까요? 이름은 어렵지만, 하나씩 비유로 풀면 의외로 단순합니다.</p>
+
+<div class="section-no">03 · TECH DEEP DIVE</div>
+<h2>3. 기술 딥다이브 — 미사일, 자물쇠 두 개, 그리고 설계도 파쇄기</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>ADC</strong><span>항체-약물 접합체. 암세포만 찾아가는 미사일에 독약을 실은 약.</span></div>
+ <div class="glossary-item"><strong>이중항체</strong><span>두 개의 서로 다른 표적에 동시에 붙는 항체. 자물쇠 두 개를 한 번에.</span></div>
+ <div class="glossary-item"><strong>RNAi</strong><span>병을 일으키는 단백질의 "설계도(mRNA)"를 잘라 발현 자체를 막는 기술.</span></div>
+ <div class="glossary-item"><strong>GLP-1</strong><span>식욕을 억제하는 호르몬. 비만·당뇨 치료제(오젬픽·마운자로)의 원리.</span></div>
+</div>
+
+<p>차세대 신약들은 이름이 무섭지만, 작동 원리는 일상 비유로 다 풀립니다. 하나씩 보죠.</p>
+
+<p>먼저 <strong>ADC(항체-약물 접합체)</strong>. 기존 항암 화학요법이 몸 전체에 독약을 뿌려 암세포와 정상세포를 함께 죽이는 "융단폭격"이었다면, ADC는 암세포만 찾아가는 <strong>유도미사일</strong>에 독약을 실은 겁니다. 항체(미사일의 유도장치)가 암세포 표면의 특정 표지를 찾아가 정확히 그 세포에만 독성 약물을 터뜨리죠. 부작용은 줄고 효과는 키운, 항암 역사의 변곡점입니다. 한국의 리가켐바이오가 이 분야에서 12건, 누적 83억 달러 이상을 기술수출한 글로벌 강자입니다.</p>
+
+<p>다음 <strong>이중항체</strong>. 암세포는 보통 여러 개의 방어막을 겹겹이 두릅니다. 단일항체가 자물쇠 하나만 여는 열쇠라면, 이중항체는 <strong>자물쇠 두 개를 동시에 여는 열쇠</strong>입니다. 대표주자 이보네시맙(PD-1×VEGF, 두 표적 동시 공략)은 폐암 임상에서 현존 최강 항암제 키트루다 대비 질병 진행·사망 위험을 49% 낮췄습니다(위험비 HR=0.51). 단일항체의 왕을 이중항체가 넘어선 상징적 수치죠. 그래서 글로벌 제약사들이 이중항체 딜에 돈을 쏟아붓습니다 — BMS-바이오엔텍 126억 달러, 다케다-이노벤트 125억 달러 등.</p>
+
+<p>세 번째 <strong>RNAi(RNA 간섭)</strong>. 병을 일으키는 나쁜 단백질을 없애는 두 가지 방법이 있습니다. 이미 만들어진 단백질을 잡는 것(기존 약), 아니면 아예 그 단백질의 <strong>설계도를 파쇄</strong>하는 것(RNAi). RNAi는 나쁜 단백질을 만드는 명령서(mRNA)에 달라붙어 발현 자체를 차단합니다. 투약 주기가 길어(연 1~2회 목표) 환자 편의가 압도적이죠. 이 약을 대량 생산하는 CDMO 시장은 2024년 25.4억 달러에서 2030년대 80억 달러대로 연 13% 안팎 성장하고, 한국의 에스티팜이 세계 4대 과점 사업자 중 하나입니다.</p>
+
+<p>그리고 요즘 가장 뜨거운 <strong>in-vivo CAR-T</strong>. 기존 CAR-T 항암치료는 환자 몸에서 면역세포를 꺼내 공장에서 개조한 뒤 다시 넣는(ex-vivo) 방식이라 비싸고 오래 걸렸습니다. in-vivo는 그 개조를 <strong>몸 안에서 직접</strong> 합니다 — 공장에 보낼 필요 없이 주사 한 방으로요. 릴리가 이 기술을 가진 회사(Kelonia)를 70억 달러에 인수하며 판이 커졌고, 한국의 알지노믹스도 RNA 편집 플랫폼으로 릴리와 1.9조 원 규모 딜을 맺었습니다.</p>
+
+<p>마지막으로 지금 시장의 왕, <strong>비만·대사(GLP-1)</strong>. 식욕을 억제하는 호르몬을 모방해 체중을 획기적으로 줄이는 약입니다. 릴리의 마운자로·젭바운드, 노보의 오젬픽·위고비가 시장을 양분하고 있고, 릴리의 차세대 후보 레타트루타이드는 3상에서 28.3%라는 놀라운 체중 감량을 보였습니다.</p>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 자가면역질환의 "재활용 공장 끄기"</div>
+ <p>자가면역질환은 우리 몸의 면역 항체(IgG)가 자기 몸을 공격하는 병입니다. 그런데 이 항체는 몸 안에서 계속 재활용됩니다 — FcRn이라는 "재활용 공장"이 항체를 회수해 다시 돌리거든요. anti-FcRn 치료제는 이 <strong>재활용 공장을 꺼버려</strong> 나쁜 항체가 빨리 사라지게 합니다. argenx의 Vyvgart가 이 시장을 열었고 2025년 연매출 41억 달러를 기록했는데, 셀트리온이 원가 경쟁력으로 진입을 노리고 있습니다.</p>
+</div>
+
+<p class="transition">무기들을 알았으니, 이 돈이 신약개발 밸류체인의 어디서 벌리는지 지도를 펼쳐보겠습니다.</p>
+
+<div class="section-no">04 · VALUE CHAIN</div>
+<h2>4. 밸류체인 — 발굴부터 로열티까지, K-바이오의 두 갈래 길</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>CDMO</strong><span>위탁개발생산. 남의 약을 대신 개발·생산해주는 사업. "약계의 파운드리".</span></div>
+ <div class="glossary-item"><strong>마일스톤</strong><span>기술수출 후 임상 단계 통과 때마다 받는 성과급.</span></div>
+ <div class="glossary-item"><strong>로열티</strong><span>기술수출한 약이 팔릴 때마다 매출의 일정 비율로 받는 돈.</span></div>
+ <div class="glossary-item"><strong>SC 제형</strong><span>정맥주사(IV)를 피하주사(SC)로 바꿔 병원 안 가고 맞게 하는 기술.</span></div>
+</div>
+
+<p>신약이 돈이 되는 길은 크게 두 갈래입니다. 하나는 <strong>직접 개발해서 파는 길</strong>(신약 발굴 → 전임상 → 임상 1·2·3상 → 허가 → 판매), 다른 하나는 <strong>중간에 권리를 파는 길</strong>(기술수출 L/O → 계약금 + 마일스톤 + 로열티). 신약 하나를 끝까지 개발하려면 조 단위 돈과 10년이 걸리고 실패 확률도 높아서, 한국 바이오텍 다수는 임상 초중기에 글로벌 제약사에 기술을 파는 L/O 모델을 택합니다. 알테오젠·리가켐·한미·알지노믹스가 모두 이 길이죠.</p>
+
+<p>또 다른 축이 <strong>CDMO</strong>입니다. 절벽 경제에서 신약이 쏟아질수록, 그걸 대신 만들어주는 공장이 돈을 법니다 — 골드러시의 곡괭이·삽 장수 격이죠. 삼성바이오로직스가 이 분야 글로벌 1위로, 누적 수주가 21.4조 원에 달합니다. 여기에 SC 제형 전환(정맥주사를 피하주사로 바꿔 환자 편의를 높이는 기술)이라는 특수 밸류체인이 붙는데, 알테오젠의 ALT-B4 플랫폼이 세계적 경쟁력을 가진 영역입니다.</p>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 320" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">신약 밸류체인 — 어디서 K-바이오가 돈을 버나</text>
+ <rect x="40" y="55" width="140" height="55" rx="10" fill="#8DC8E8"/><text x="110" y="80" text-anchor="middle" font-size="12.5" fill="#043B72" font-weight="bold">① 발굴·전임상</text><text x="110" y="99" text-anchor="middle" font-size="11" fill="#043B72">플랫폼 기술</text>
+ <rect x="205" y="55" width="140" height="55" rx="10" fill="#5B9BD5"/><text x="275" y="80" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">② 임상 1·2상</text><text x="275" y="99" text-anchor="middle" font-size="11" fill="#fff">가치 입증</text>
+ <rect x="370" y="55" width="140" height="55" rx="10" fill="#0086B8"/><text x="440" y="80" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">③ L/O 기술수출</text><text x="440" y="99" text-anchor="middle" font-size="11" fill="#fff">계약금·마일스톤</text>
+ <rect x="535" y="55" width="140" height="55" rx="10" fill="#043B72"/><text x="605" y="80" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">④ 임상 3상·허가</text><text x="605" y="99" text-anchor="middle" font-size="11" fill="#fff">빅파마 담당</text>
+ <rect x="700" y="55" width="140" height="55" rx="10" fill="#CB6015"/><text x="770" y="80" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">⑤ 판매·로열티</text><text x="770" y="99" text-anchor="middle" font-size="11" fill="#fff">매출 연동 수익</text>
+ <g fill="#84888B" font-size="20"><text x="192" y="88">→</text><text x="357" y="88">→</text><text x="522" y="88">→</text><text x="687" y="88">→</text></g>
+ <rect x="40" y="140" width="470" height="60" rx="10" fill="#EFF7EC" stroke="#27AE60" stroke-width="2"/>
+ <text x="60" y="164" font-size="13" fill="#1e7e46" font-weight="bold">L/O 트랙 (기술 팔기)</text>
+ <text x="60" y="186" font-size="11.5" fill="#2b2f33">알테오젠(SC)·리가켐(ADC)·한미(GLP)·알지노믹스(RNA편집)</text>
+ <rect x="535" y="140" width="305" height="60" rx="10" fill="#FFF8E1" stroke="#F58220" stroke-width="2"/>
+ <text x="555" y="164" font-size="13" fill="#CB6015" font-weight="bold">CDMO 트랙 (대신 만들기)</text>
+ <text x="555" y="186" font-size="11.5" fill="#2b2f33">삼성바이오로직스(항체)·에스티팜(RNA)·셀트리온(바이오시밀러)</text>
+ <rect x="40" y="225" width="800" height="70" rx="10" fill="#FDECEA" stroke="#E74C3C" stroke-width="2"/>
+ <text x="60" y="249" font-size="13" fill="#E74C3C" font-weight="bold">⚠ 병목·수익 집중 구간</text>
+ <text x="60" y="271" font-size="11.5" fill="#2b2f33">③ L/O 시점의 협상력(임상 데이터 강도) — 이보네시맙 HR 0.51처럼 강한 데이터가 딜 규모를 결정 [R-미래이중항체]</text>
+ <text x="60" y="289" font-size="11.5" fill="#2b2f33">④~⑤ 빅파마가 3상·판매를 담당 = 로열티는 안정적이나 개발 통제권은 상실</text>
+</svg>
+<div class="svgcap">K-바이오의 강점은 ①~③ 구간(플랫폼·초중기 임상·기술수출)과 CDMO에 집중됩니다. 3상·판매(④~⑤)는 대부분 글로벌 빅파마가 담당하죠.</div>
+</div>
+
+<p class="transition">그럼 이 파이는 얼마나 클까요? 절벽에서 떨어지는 돈과 새로 열리는 시장의 크기를 숫자로 확인하겠습니다.</p>
+
+<div class="section-no">05 · MARKET SIZE</div>
+<h2>5. 시장 규모 — 3.2조 달러 본판, 그 안의 폭발하는 소시장들</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>CAGR</strong><span>연평균 성장률.</span></div>
+ <div class="glossary-item"><strong>모달리티</strong><span>약을 만드는 방식·유형(저분자·항체·ADC·RNA 등).</span></div>
+ <div class="glossary-item"><strong>M&amp;A</strong><span>인수·합병. 빅파마가 파이프라인을 사들이는 주요 통로.</span></div>
+</div>
+
+<p>먼저 본판 크기. 글로벌 제약 시장은 2024년 약 1.65조 달러에서 2030년 2.35~3.15조 달러, 2035년엔 3.2조 달러까지 성장할 전망입니다 — 연평균 6~7%<span class="citation">[W1][W6]</span>. 성숙 산업치고는 견조하죠. 진짜 이야기는 이 안의 <strong>폭발하는 소시장들</strong>에 있습니다.</p>
+
+<p>ADC(항암 유도미사일) 시장은 2025년 156억 달러에서 2031년 715억 달러로 연 28.9% 성장하고<span class="citation">[W4]</span>, 항암 ADC만 떼어도 2030년 500억 달러 기회로 평가됩니다<span class="citation">[W5]</span>. RNA 치료제 CDMO는 2024년 25.4억 달러에서 2030년 83억 달러, 연 13.2%. anti-FcRn 시장은 argenx의 Vyvgart 한 품목이 이미 연 41억 달러(1분기 매출 13억 달러)를 벌고 있고, 골관절염 치료제는 2025년 54.9억 달러에서 2033년 108.9억 달러로 커집니다. 그리고 이 모든 성장의 연료가 M&A입니다 — 2025년 글로벌 바이오 M&A가 1,330억 달러로 전년비 133% 폭증했고, 2026년 1분기도 2020년 이후 최고 수준이었습니다.</p>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">폭발하는 소시장 — ADC가 6년 만에 4.6배 (본판 대비 성장률)</text>
+ <line x1="70" y1="235" x2="880" y2="235" stroke="#84888B" stroke-width="2"/>
+ <rect x="130" y="150" width="80" height="85" fill="#8DC8E8" rx="4"/><text x="170" y="142" text-anchor="middle" font-size="12.5" fill="#0086B8" font-weight="bold">$156억</text><text x="170" y="255" text-anchor="middle" font-size="11.5">ADC 2025</text>
+ <rect x="250" y="55" width="80" height="180" fill="#F58220" rx="4"/><text x="290" y="47" text-anchor="middle" font-size="12.5" fill="#CB6015" font-weight="bold">$715억</text><text x="290" y="255" text-anchor="middle" font-size="11.5">ADC 2031</text>
+ <text x="230" y="120" font-size="11.5" fill="#CB6015" font-weight="bold">CAGR 28.9%</text>
+ <rect x="420" y="175" width="80" height="60" fill="#A5C8E4" rx="4"/><text x="460" y="167" text-anchor="middle" font-size="12.5" fill="#0086B8" font-weight="bold">$25억</text><text x="460" y="255" text-anchor="middle" font-size="11.5">RNA CDMO 24</text>
+ <rect x="540" y="120" width="80" height="115" fill="#00A9CE" rx="4"/><text x="580" y="112" text-anchor="middle" font-size="12.5" fill="#0086B8" font-weight="bold">$83억</text><text x="580" y="255" text-anchor="middle" font-size="11.5">RNA CDMO 30</text>
+ <rect x="700" y="90" width="80" height="145" fill="#043B72" rx="4"/><text x="740" y="82" text-anchor="middle" font-size="12.5" fill="#043B72" font-weight="bold">$1.33천억</text><text x="740" y="255" text-anchor="middle" font-size="11.5">M&amp;A 2025</text>
+ <text x="805" y="140" font-size="11" fill="#84888B">+133%</text>
+ <text x="805" y="158" font-size="11" fill="#84888B">YoY</text>
+ <text x="470" y="285" text-anchor="middle" font-size="11" fill="#84888B">출처: Mordor·미래에셋·대신증권 종합 [W4][R-미래RNAi][R-대신]</text>
+</svg>
+<div class="svgcap">본판(연 6~7%)은 성숙했지만, 그 안의 ADC·RNA·비만 소시장은 두 자릿수로 폭발합니다. 절벽에서 풀린 돈이 이 소시장들로 흘러드는 구조입니다.</div>
+</div>
+
+<table>
+<tr><th>세부 시장</th><th>현재</th><th>미래 전망</th><th>CAGR</th><th>출처</th></tr>
+<tr><td>글로벌 제약 (본판)</td><td class="num">$1.65조(2024)</td><td class="num">$3.2조(2035)</td><td class="num">6~7%</td><td>Towards HC / Precedence<span class="citation">[W1][W6]</span></td></tr>
+<tr><td>ADC (항체-약물 접합체)</td><td class="num">$156억(2025)</td><td class="num">$715억(2031)</td><td class="num">28.9%</td><td>Mordor<span class="citation">[W4]</span></td></tr>
+<tr><td>항암 ADC</td><td class="num">-</td><td class="num">$500억(2030)</td><td class="num">-</td><td>BioSpace<span class="citation">[W5]</span></td></tr>
+<tr><td>RNA 치료제 CDMO</td><td class="num">$25.4억(2024)</td><td class="num">$83억(2030)</td><td class="num">13.2%</td><td>미래에셋</td></tr>
+<tr><td>골관절염 치료제</td><td class="num">$54.9억(2025)</td><td class="num">$108.9억(2033)</td><td class="num">8.9%</td><td>Grand View</td></tr>
+<tr><td>글로벌 바이오 M&amp;A</td><td class="num">$1,330억(2025)</td><td class="num">+133% YoY</td><td class="num">-</td><td>대신증권</td></tr>
+</table>
+
+<p>다만 절벽에서 떨어지는 돈도 봐야 균형이 맞습니다. IRA(미국 약가 인하법)의 최대 약가 협상(MFP)으로 자누비아 -33%, 엔트레스토 -42%, 엔브렐 -37% 같은 기존 블록버스터의 약가가 이미 깎였고, 여기에 최혜국 대우(MFN) 약가 정책까지 확대되면 빅파마 펀더멘털에 직격탄이 됩니다. 즉 이 시장은 "새 무기로 자리를 뺏는 성장"과 "약가 인하로 파이가 눌리는 압박"이 동시에 진행됩니다.</p>
+
+<p class="transition">그럼 이 자리 뺏기 전쟁에서 누가 이기고 있을까요? 실제 종목들의 이야기로 들어가겠습니다.</p>
+
+<div class="section-no">06 · COMPETITION</div>
+<h2>6. 경쟁 구도 및 기업 분석 — 곡괭이 장수, 무기 상인, 그리고 왕들</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>PDUFA</strong><span>미국 FDA가 신약 승인 여부를 결정하기로 약속한 날짜. 주가의 핵심 이벤트.</span></div>
+ <div class="glossary-item"><strong>ORR</strong><span>객관적 반응률. 항암제가 종양을 줄인 환자 비율. 높을수록 효과적.</span></div>
+ <div class="glossary-item"><strong>PBM</strong><span>미국 약제급여관리회사. 어떤 약을 보험에 넣을지 정하는 문지기.</span></div>
+</div>
+
+<p>해외의 왕들부터. 비만 시장은 <strong>일라이 릴리(LLY)</strong>와 <strong>노보 노디스크(NVO)</strong>의 양강 구도입니다. 릴리는 1분기 매출이 전년비 55.5% 폭증했고, 마운자로+젭바운드 합산 2026년 매출이 550억 달러(+50.6%)로 전망됩니다. 차세대 레타트루타이드가 3상에서 28.3% 체중 감량을 보이며 다음 왕좌도 예약해뒀죠. 여기에 in-vivo CAR-T(Kelonia 70억 달러 인수)로 모달리티까지 확장 중입니다. 밸류에이션(선행 PER 30배)은 부담이지만 성장 속도가 이를 정당화하는 구도입니다.</p>
+
+<p>LOE 극복의 교과서는 <strong>애브비(ABBV)</strong>입니다. 앞서 봤듯 휴미라 절벽을 스카이리치+린버크로 완벽히 메웠고, 대신증권이 최선호주로 꼽았습니다 — 선행 PER 15.2배로 빅파마 평균 대비 저평가에, 2026년 EPS가 42.5% 늘어날 전망이거든요. 무기 상인 쪽에선 <strong>서밋 테라퓨틱스(SMMT)</strong>가 이보네시맙(키트루다 대비 위험 49%↓)의 FDA 결정(PDUFA 11월 14일)을 앞뒀고, <strong>argenx(ARGX)</strong>가 anti-FcRn 시장을 Vyvgart로 지배하고 있습니다.</p>
+
+<p>이제 국내 — 여기가 이 보고서의 핵심입니다. <strong>삼성바이오로직스(207940.KS)</strong>는 절벽 경제의 곡괭이 장수입니다. CDMO 1위로 누적 수주 21.4조 원, 승인 제품 1,324건, 5공장이 2027년 상반기 램프업하고 미국 록빌 공장이 2026년 3분기부터 본격 매출화합니다. 영업이익률 45~46%의 안정적 현금창출력이 강점이죠. 다만 5월 노조 파업으로 3분기 생산 차질(약 1,500억 원)이 있었다는 게 단기 부담입니다.</p>
+
+<p><strong>알테오젠(196170.KQ)</strong>은 SC 제형 플랫폼의 세계적 강자입니다. 키트루다 SC의 파트너로서 특허 절벽의 직접 수혜를 받고, MSD·다이이찌산쿄·사노피 등 다수 빅파마로부터 마일스톤과 로열티를 복합 수취합니다. ROE 60% 이상, 영업이익률 48~67%로 수익성이 압도적이지만, PER이 70배대로 사악한 밸류에이션이라 실적 성장의 지속성이 필수입니다. <strong>셀트리온(068270.KS)</strong>은 바이오시밀러 강자에서 신약 개발사로 변신 중으로, 2038년까지 제품을 11개에서 41개로 늘려 TAM을 85조 원에서 408조 원으로 5배 확장하겠다는 청사진을 내놨습니다. anti-FcRn(CT-P77)으로 argenx의 아성에 원가 경쟁력으로 도전합니다.</p>
+
+<p>강소 바이오텍도 화려합니다. <strong>리가켐바이오(141080.KQ)</strong>는 ADC 플랫폼으로 12건, 83억 달러 이상을 기술수출한 글로벌 ADC 강자로, 특히 ROR1 ADC(LCB71)가 혈액암 병용 임상에서 ORR 100%라는 경이로운 데이터를 냈습니다. <strong>한미약품(128940.KS)</strong>은 릴리에 GLP-2 신약을 1.9조 원 규모로 기술수출하며 파이프라인 가치를 끌어올렸고, <strong>알지노믹스(476830.KQ)</strong>는 RNA 편집 플랫폼으로 릴리와 1.9조 원 딜을 맺고 간암 임상에서 경쟁약 대비 우수한 반응률을 보였습니다. <strong>대웅제약(069620.KS)</strong>은 보툴리눔 톡신 나보타의 미국 수출 급증(2분기 1,250억 원, +79%)으로 실적 서프라이즈가 기대되지만, 9월 말부터 15% 관세가 부과된다는 게 하방 요인입니다.</p>
+
+<table>
+<tr><th>종목 (티커)</th><th>포지션</th><th>목표가</th><th>투자 포인트</th><th>리스크</th></tr>
+<tr><td>삼성바이오로직스 (207940.KS)</td><td>CDMO 1위</td><td>180만 원</td><td>누적수주 21.4조, 5공장·록빌 램프업, OPM 45%</td><td>노조 파업 생산차질(-1,500억)</td></tr>
+<tr><td>셀트리온 (068270.KS)</td><td>시밀러→신약</td><td>28만 원</td><td>TAM 85→408조 확장, anti-FcRn 원가 진입</td><td>신약 임상 불확실성</td></tr>
+<tr><td>알테오젠 (196170.KQ)</td><td>SC 플랫폼</td><td>50만 원</td><td>키트루다 SC 파트너, ROE 60%+, 로열티 복합</td><td>PER 70배대 고밸류</td></tr>
+<tr><td>리가켐바이오 (141080.KQ)</td><td>ADC L/O</td><td>NR</td><td>12건 83억달러 기술수출, ROR1 ADC ORR 100%</td><td>TROP2 경쟁 심화, 임상 리스크</td></tr>
+<tr><td>한미약품 (128940.KS)</td><td>대사 L/O</td><td>70만 원</td><td>릴리 GLP-2 1.9조 딜, 삼중작용제</td><td>마일스톤 인식 시점 지연</td></tr>
+<tr><td>대웅제약 (069620.KS)</td><td>톡신 수출</td><td>22만 원</td><td>나보타 미국 2Q +79%, PER 9.5배</td><td>9월 말 15% 관세</td></tr>
+<tr><td>Eli Lilly (LLY)</td><td>비만 왕</td><td>차선호</td><td>마운자로+젭바운드 550억달러, 레타트루타이드</td><td>비만 경쟁 심화, 고밸류</td></tr>
+<tr><td>AbbVie (ABBV)</td><td>LOE 극복</td><td>최선호</td><td>스카이리치+린버크로 휴미라 공백 상쇄, PER 15배</td><td>임상 미충족 시 리레이팅 실패</td></tr>
+</table>
+
+<p class="transition">종목 지도를 봤으니, 퀀트 펀드매니저의 언어로 옮겨보겠습니다 — 바이오는 팩터로 어떻게 다뤄야 안전할까요?</p>
+
+<div class="section-no">07 · QUANT VIEW</div>
+<h2>7. 퀀트 관점 시사점 — 바이오는 "이벤트"가 팩터다</h2>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 복권 한 장 vs 복권 한 묶음</div>
+ <p>바이오 개별 종목 투자는 복권 한 장과 비슷합니다. 임상 성공이면 몇 배, 실패면 반토막 — 결과가 극단적이죠. 그런데 성공 확률이 있는 복권을 <strong>여러 장 묶어 사면</strong> 이야기가 달라집니다. 한두 장이 꽝이어도 나머지가 메워주거든요. 그래서 바이오는 개별 베팅보다 바스켓(묶음)으로 접근할 때 위험 대비 수익이 좋아집니다. 여러 종목을 계량적으로 분산하는 퀀트 펀드의 강점이 가장 빛나는 섹터가 바로 바이오인 이유입니다.</p>
+</div>
+
+<p>바이오 섹터는 전통적 밸류·모멘텀 팩터가 잘 안 통하는 특이 영역입니다. 임상 데이터 하나, FDA 결정 하나에 주가가 반토막 나거나 두 배가 되거든요. 그래서 이 테마의 핵심 팩터는 <strong>이벤트(catalyst)</strong>입니다. 스크리닝은 세 축으로 제안합니다. 첫째 <strong>이벤트 밀도</strong> — 향후 6~12개월 내 PDUFA·임상 탑라인·L/O 마일스톤이 몰린 종목(서밋 11월 PDUFA, 알테오젠 특허·로열티 인식 등)에 가점. 둘째 <strong>수익화 가시성</strong> — L/O 로열티·CDMO 수주처럼 실현된 현금흐름 비중이 높은 종목(삼성바이오·알테오젠)은 코어, 임상 성패에 전부를 건 순수 R&D 바이오텍(알지노믹스)은 위성으로. 셋째 <strong>절벽 노출도</strong> — 빅파마 중 LOE를 신약으로 상쇄 가능한 곳(애브비)엔 가점, 상쇄 대책 없이 만료만 앞둔 곳엔 감점.</p>
+
+<p>밸류 팩터를 쓸 땐 함정을 조심해야 합니다. 한국 헬스케어의 EPS CAGR 28% vs 주가 -17%라는 괴리는 매력적이지만, 바이오텍 다수는 적자라 PER·PBR이 무의미합니다. 대신 CDMO·L/O 실현 매출 기반 기업(삼성바이오·셀트리온·한미)으로 밸류 팩터 유니버스를 한정하는 게 안전합니다. 퀄리티 팩터로는 "플랫폼 반복성" — 알테오젠 SC, 리가켐 ADC처럼 하나의 플랫폼으로 여러 딜을 반복 창출하는 기업에 가점하면 됩니다.</p>
+
+<p>포트폴리오 아이디어는 "코어-새틀라이트 + 이벤트 헤지"입니다. 코어(50%)엔 실현 현금흐름이 있는 삼성바이오로직스·알테오젠·셀트리온·애브비·릴리를, 새틀라이트(30%)엔 L/O 모멘텀이 살아있는 리가켐·한미·서밋을, 나머지(20%)엔 고위험 고보상의 순수 임상 바이오텍(알지노믹스 등)을 소액 분산 배치합니다. 개별 종목의 임상 실패 리스크가 크므로, 바이오는 <strong>바스켓으로 접근</strong>하는 것이 개별 베팅보다 위험 대비 수익이 우월합니다 — 퀀트 펀드의 분산 강점이 가장 빛나는 섹터죠.</p>
+
+<p class="transition">물론 자리 뺏기 전쟁엔 늘 반격과 규제가 따릅니다. 무엇이 잘못될 수 있는지 정면으로 보겠습니다.</p>
+
+<div class="section-no">08 · RISK</div>
+<h2>8. 리스크 분석 — 임상은 실패하고, 약가는 깎이고, 관세가 붙는다</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>IRA / MFP</strong><span>미국 인플레 감축법의 최대 약가 협상. 블록버스터 약가를 강제 인하.</span></div>
+ <div class="glossary-item"><strong>MFN</strong><span>최혜국 대우 약가. 미국 약가를 최저가 국가 수준으로 낮추려는 정책.</span></div>
+ <div class="glossary-item"><strong>CRS</strong><span>사이토카인 방출 증후군. CAR-T 등 면역치료의 대표적 부작용.</span></div>
+</div>
+
+<p>가장 근본적인 리스크는 <strong>임상 실패</strong>입니다. 바이오의 모든 밸류에이션은 "이 약이 결국 승인된다"는 가정 위에 있습니다. 3상에서 미끄러지면 그 가정이 무너지죠. in-vivo CAR-T는 효과는 놀랍지만 바이러스 벡터 면역반응(ESO-T01에서 Grade 3+ CRS 60%) 같은 안전성 과제가 남아있고, anti-FcRn 계열은 제품 간 효능 차이가 작아 출시 시점·가격에서 밀리면 시장을 못 먹습니다 — 이미 익스프레스 스크립츠가 일부 anti-FcRn을 보험 배제 목록에 올렸죠.</p>
+
+<p>둘째, <strong>약가 인하 정책</strong>. IRA의 MFP로 기존 블록버스터 약가가 30~40%씩 깎였고, MFN 정책이 메디케어 전체로 확대되면 빅파마 펀더멘털이 직격탄을 맞습니다(다만 사법 리스크로 통과 가능성은 낮다는 게 다수 견해). 셋째, <strong>관세</strong>. 한국산 특허 의약품에 9월 29일부터 15% 관세가 부과되면 나보타 같은 수출 품목의 4분기 이후 실적이 둔화됩니다. 넷째, <strong>금리·수급</strong>. 바이오는 대표적 성장주라 금리에 민감하고, 국내 바이오는 수급이 얇아 반도체 등 대형 섹터 순환매에 휘둘립니다. 다섯째, <strong>고밸류 종목의 조정</strong> — 알테오젠(PER 70배대) 같은 종목은 마일스톤 인식이 한 분기만 밀려도 큰 변동성을 겪습니다.</p>
+
+<div class="vsbox">
+ <div class="vs bull">
+  <div class="t">🐂 Bull — 빈자리를 K-바이오가 차지한다</div>
+  <p>2027~2028 절벽에서 157조 원이 풀리는 동안, 삼성바이오는 CDMO 수주로, 알테오젠·리가켐·한미는 L/O 로열티로 그 경제에 올라탑니다. 서밋 이보네시맙 FDA 승인, 릴리 레타트루타이드 데이터 등 이벤트가 연쇄 점화되고, EPS CAGR 28%의 저평가가 해소됩니다.</p>
+ </div>
+ <div class="vs bear">
+  <div class="t">🐻 Bear — 임상·약가·관세의 삼중고</div>
+  <p>핵심 임상이 미끄러지고 in-vivo CAR-T 안전성 이슈가 부각됩니다. MFN·IRA 약가 인하가 확대되고 한국산 관세가 실적을 눌러, 고밸류 종목부터 조정받습니다. 얇은 수급 탓에 순환매에서 소외되며 저평가가 장기화됩니다.</p>
+ </div>
+</div>
+
+<p class="transition">이제 이 모든 분석을 펀드매니저가 바로 꺼내 쓸 수 있게 압축하겠습니다.</p>
+
+<div class="section-no">09 · 운용 요약</div>
+<h2>9. 운용 요약 — 펀드매니저 즉시 활용 패널</h2>
+
+<div class="exec">
+ <div class="exec-title">📌 R1 — 투자 종목 카드 (Stock Coverage &amp; Ranking)</div>
+ <p><strong>Tier 1 (실현 현금흐름 코어):</strong> 삼성바이오로직스(207940.KS)·알테오젠(196170.KQ) + 해외 AbbVie(ABBV)·Eli Lilly(LLY). <strong>Tier 2 (L/O 모멘텀):</strong> 셀트리온(068270.KS)·리가켐바이오(141080.KQ)·한미약품(128940.KS) + Summit(SMMT)·argenx(ARGX). <strong>Tier 3 (이벤트·수출):</strong> 대웅제약(069620.KS)·알지노믹스(476830.KQ). 임상 실패 리스크가 크므로 <strong>개별 베팅보다 바스켓</strong> 권고.</p>
+</div>
+<div class="exec" style="border-left-color:var(--blue);">
+ <div class="exec-title">📚 R2 — 테마 학습 노트 (Theme Pedagogy)</div>
+ <p>30분 핵심 개념: ①LOE 절벽 = 2028년 157조 원 만료, 빈자리 뺏기 전쟁 ②ADC=유도미사일, 이중항체=자물쇠 두 개, RNAi=설계도 파쇄, in-vivo CAR-T=몸 안 개조 ③K-바이오 두 길: CDMO(대신 만들기)·L/O(기술 팔기) ④anti-FcRn=면역 재활용 공장 끄기 ⑤EPS 28% vs 주가 -17%의 저평가. 헷갈리는 용어: 시밀러≠제네릭, 마일스톤≠로열티.</p>
+</div>
+<div class="exec" style="border-left-color:var(--pos);">
+ <div class="exec-title">✓ R3 — 검증 결과 (Fact Verification)</div>
+ <p>제약 본판 3.2조 달러·ADC 715억 달러는 웹 4개 출처 교차검증<span class="citation">[W1][W4][W5][W6]</span>. LOE 절벽 157조 원(6.9%)·EPS CAGR 28%는 대신증권 원문 일치. 이보네시맙 HR 0.51·Vyvgart 41억 달러·삼성바이오 수주 21.4조는 페이퍼 원문 대조 확인. 목표가는 발간 시점 기준 — 진입 전 재확인 권고.</p>
+</div>
+<div class="exec" style="border-left-color:var(--terra);">
+ <div class="exec-title">🧵 R4 — 스토리 일관성 (Story Coherence)</div>
+ <p>하나의 이야기: 2028년 절벽에서 157조 원이 떨어진다 → 빈자리를 새 무기(ADC·이중항체·RNAi·비만약)가 노린다 → 그 무기와 CDMO를 K-바이오가 쥐었다 → 이익은 가장 빠른데 주가는 가장 싸다 → 단, 임상·약가·관세가 자리 뺏기를 방해한다. §2 절벽 문제의식이 §8 리스크까지 관통합니다.</p>
+</div>
+
+<p class="transition">마지막으로, 이 보고서가 딛고 선 근거들을 밝힙니다.</p>
+
+<div class="section-no">10 · 참고문헌</div>
+<h2>10. 참고문헌</h2>
+
+<h3 class="refhead">【웹 검색 자료】</h3>
+<div class="reference-item">[W1] <a href="https://www.towardshealthcare.com/insights/pharmaceutical-market-sizing" target="_blank">Pharmaceutical Market to Reach USD 3,219.76 Billion by 2035</a> — Towards Healthcare</div>
+<div class="reference-item">[W2] <a href="https://www.evaluate.com/press-release/evaluate-releases-2030-forecasts-for-global-pharmaceutical-market/" target="_blank">Evaluate 2030 Forecasts for Global Pharmaceutical Market</a> — Evaluate</div>
+<div class="reference-item">[W3] <a href="https://www.grandviewresearch.com/industry-analysis/antibody-drug-conjugates-market" target="_blank">Antibody Drug Conjugates Market Size Report, 2026-2033</a> — Grand View Research</div>
+<div class="reference-item">[W4] <a href="https://www.mordorintelligence.com/industry-reports/antibody-drug-conjugates-market" target="_blank">ADC Market to Reach $71.55 Billion by 2031 (CAGR 28.9%)</a> — Mordor Intelligence</div>
+<div class="reference-item">[W5] <a href="https://www.biospace.com/press-releases/global-cancer-antibody-drug-conjugates-market-us-50-billion-opportunity-by-2030" target="_blank">Cancer ADC Market US$50 Billion Opportunity by 2030</a> — BioSpace</div>
+<div class="reference-item">[W6] <a href="https://www.precedenceresearch.com/pharmaceutical-market" target="_blank">Pharmaceutical Market to Hit USD 3.20 Trillion by 2035</a> — Precedence Research</div>
+
+<h3 class="refhead">【금융 데이터】</h3>
+<div class="reference-item">[D1] Yahoo Finance / TradingView — 삼성바이오로직스(207940.KS), 셀트리온(068270.KS), 알테오젠(196170.KQ), 리가켐바이오(141080.KQ), 한미약품(128940.KS), 대웅제약(069620.KS) 주가·밸류에이션 (2026.07 기준)</div>
+<div class="reference-item">[D2] Yahoo Finance — Eli Lilly(LLY), Novo Nordisk(NVO), AbbVie(ABBV), Summit(SMMT), argenx(ARGX) 시가총액·PER</div>
+<div class="reference-item">[D3] 각 기업 IR·FDA PDUFA 캘린더 — 임상 이벤트·마일스톤 일정</div>
+
+<hr class="section-divider">
+<div class="disclaimer">
+ 본 보고서는 <strong>AI·퀀트 리서치</strong> 내부 참고용으로 작성되었으며, 증권사 리서치 페이퍼를 종합·재구성한 2차 분석 자료입니다.<br>
+ 데이터 시점은 2026.07.03 기준이며, 시장 수치·목표주가는 각 출처 발간 시점의 값으로 현재와 차이가 있을 수 있습니다.<br>
+ 최종 투자 판단과 그 결과에 대한 책임은 펀드매니저 본인에게 있으며, 본 자료는 특정 종목의 매매를 권유하지 않습니다.<br>
+ Workflow: indepth-research 스킬 기반 병렬 딥리드 + 웹 교차검증 · AI·퀀트 리서치.
+</div>
+
+</div>
+</body>
+</html>

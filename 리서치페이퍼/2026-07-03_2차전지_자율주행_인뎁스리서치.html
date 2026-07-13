@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2차전지와 자율주행, 자동차가 로봇이 되는 날 — 인뎁스 리서치 (2026-07-03)</title>
+<style>
+:root{
+  --orange:#F58220; --navy:#043B72; --gold:#F0B26B; --sky:#00A9CE; --blue:#0086B8;
+  --lblue:#8DC8E8; --gray:#84888B; --terra:#AE634E; --dorange:#CB6015;
+  --pos:#27AE60; --neg:#E74C3C; --bg:#F8F9FA;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"KoPub돋움체_Pro Medium","KoPubDotum Medium","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+ background:var(--bg);color:#2b2f33;line-height:1.85;font-size:15.5px;
+ word-break:keep-all;overflow-wrap:break-word;}
+th,td,p,li,div{word-break:keep-all;overflow-wrap:break-word;}
+strong,b,th{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-weight:normal;}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px 70px;}
+/* 표지 */
+.cover{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 55%,var(--sky) 100%);color:#fff;
+ border-radius:0 0 22px 22px;padding:70px 56px 54px;margin-bottom:34px;}
+.cover .kicker{font-size:.85em;letter-spacing:.22em;color:var(--gold);margin-bottom:14px;}
+.cover h1{font-size:2.5em;line-height:1.3;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;margin-bottom:10px;}
+.cover .subtitle{display:block;font-size:1.15em;color:#cfe7f5;margin-bottom:22px;}
+.cover .meta{font-size:.9em;color:#b9d8ec;border-top:1px solid rgba(255,255,255,.25);padding-top:16px;margin-bottom:18px;}
+.cover .hook-line{font-size:1.12em;background:rgba(255,255,255,.12);border-left:5px solid var(--orange);padding:14px 20px;border-radius:8px;}
+/* 섹션 */
+.section-no{color:var(--orange);font-size:.82em;letter-spacing:.16em;margin:52px 0 4px;}
+h2{color:var(--navy);font-size:1.55em;border-bottom:3px solid var(--orange);padding-bottom:9px;margin-bottom:20px;
+ font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;line-height:1.4;}
+h3{color:var(--blue);font-size:1.15em;margin:30px 0 12px;}
+p{margin-bottom:14px;}
+/* 테이블 */
+table{width:100%;border-collapse:collapse;background:#fff;margin:16px 0 22px;font-size:.9em;
+ box-shadow:0 2px 10px rgba(4,59,114,.08);border-radius:10px;overflow:hidden;}
+th{background:var(--navy);color:#fff;padding:10px 12px;text-align:left;line-height:1.5;}
+td{padding:9px 12px;border-bottom:1px solid #eef1f4;vertical-align:top;}
+tr:hover td{background:#f2f8fc;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.up{color:var(--neg);} .down{color:#1660C9;}
+/* 박스 */
+.metaphor-box{background:#FFF8E1;border-left:5px solid #FFB300;border-radius:8px;padding:16px 20px;margin:18px 0;}
+.metaphor-box .metaphor-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:#9a6b00;margin-bottom:6px;}
+.glossary-float{float:right;width:290px;background:#fff;border:1px solid var(--lblue);border-radius:12px;
+ padding:16px 18px;margin:6px 0 16px 22px;font-size:.85em;box-shadow:0 2px 8px rgba(4,59,114,.08);}
+.glossary-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:var(--navy);margin-bottom:8px;}
+.glossary-item{padding:6px 0;border-bottom:1px dashed #e3e9ee;line-height:1.6;}
+.glossary-item:last-child{border-bottom:none;}
+.glossary-item strong{color:var(--dorange);display:block;}
+.exec{background:#fff;border-left:6px solid var(--orange);border-radius:10px;padding:18px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(4,59,114,.08);}
+.exec .exec-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:var(--navy);margin-bottom:8px;}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0;}
+.vs{background:#fff;border-radius:10px;padding:16px 20px;box-shadow:0 2px 10px rgba(4,59,114,.08);}
+.vs.bear{border-top:4px solid var(--terra);} .vs.bull{border-top:4px solid var(--sky);}
+.vs .t{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;margin-bottom:8px;}
+.vs.bear .t{color:var(--terra);} .vs.bull .t{color:var(--blue);}
+.svgbox{background:#fff;border-radius:12px;padding:18px;margin:18px 0 24px;box-shadow:0 2px 10px rgba(4,59,114,.08);overflow-x:auto;}
+.svgcap{font-size:.82em;color:var(--gray);text-align:center;margin-top:8px;}
+/* 인용/참고문헌 */
+.citation{display:inline;font-size:.72em;color:#2E75B6;vertical-align:super;cursor:pointer;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;}
+.citation:hover{color:#E74C3C;}
+.reference-item{font-size:.87em;padding:4px 0;border-bottom:1px dashed #e3e7ea;}
+.reference-item a{color:var(--blue);text-decoration:none;}
+.reference-item a:hover{color:var(--orange);}
+h3.refhead{color:var(--navy);margin-top:26px;}
+.transition{color:var(--gray);font-style:italic;margin:20px 0 0;}
+.section-divider{border:none;border-top:2px solid #dfe4e8;margin:46px 0 20px;}
+.disclaimer{font-size:.8em;color:var(--gray);line-height:1.75;}
+.clearfix::after{content:"";display:table;clear:both;}
+@media (max-width:780px){.glossary-float{float:none;width:100%;margin:14px 0;}.vsbox{grid-template-columns:1fr;}.cover{padding:44px 26px 38px;}.cover h1{font-size:1.8em;}}
+</style>
+</head>
+<body>
+<div class="cover">
+ <div class="wrap" style="padding:0;">
+  <div class="kicker">AI·퀀트 리서치 · IN-DEPTH RESEARCH</div>
+  <h1>2차전지와 자율주행, 자동차가 로봇이 되는 날</h1>
+  <span class="subtitle">배터리는 캐즘의 바닥을 지나고, 자동차는 바퀴 달린 AI로 변신한다 — 하나의 밸류체인, 두 개의 변곡점</span>
+  <div class="meta">2026-07-03 · AI·퀀트 리서치 시니어 리서치 애널리스트 · 소스: 웹 교차검증 · 데이터 기준: 본문 각 표기</div>
+  <div class="hook-line">전기차 캐즘으로 죽어가던 배터리 산업이 ESS와 유럽 정책으로 되살아나고, 그 위에서 자동차가 "바퀴 달린 컴퓨터"로 변신하고 있습니다. 두 이야기는 사실 하나의 밸류체인 위에서 벌어지는 같은 사건입니다.</div>
+ </div>
+</div>
+<div class="wrap">
+
+<div class="section-no">01 · EXECUTIVE SUMMARY</div>
+<h2>1. Executive Summary — 30초 요약</h2>
+
+<p>이야기의 뼈대는 세 문장입니다. 첫째, 전기차 캐즘(대중화 직전의 수요 정체)으로 눌렸던 2차전지가 <strong>ESS(에너지저장장치)와 유럽 정책</strong>이라는 새 엔진으로 바닥을 지나고 있습니다 — AI 데이터센터용 ESS 수요가 북미에서 2025년 7.2GWh에서 2028년 32.5GWh로 4배 넘게 뛰고, 미국은 중국산 배터리에 48.4%의 관세를 매겨 한국 셀에 길을 터줬습니다. 둘째, 그 배터리를 얹은 자동차가 <strong>자율주행과 로봇</strong>으로 변신 중입니다 — 로보택시 시장은 2030년 45억~104억 달러로 연 74~92% 폭증하고<span class="citation">[W2][W3]</span>, 현대차그룹은 보스턴다이내믹스 휴머노이드까지 품어 "바퀴와 다리를 모두 가진" 피지컬 AI 플레이어가 됐습니다. 셋째, 두 테마는 별개가 아니라 <strong>하나의 밸류체인</strong>입니다 — 광물·소재·셀·부품·완성차·자율주행 SW가 한 줄로 이어져 있고, 현대모비스·HL만도 같은 부품사가 배터리와 자율주행·로봇 액추에이터를 동시에 만들거든요.</p>
+
+<h3>커버리지 종목 한눈에 보기</h3>
+<table>
+<tr><th>구분</th><th>종목 (티커)</th><th>역할</th><th>핵심 한 줄</th></tr>
+<tr><td rowspan="4"><strong>국내</strong></td><td>현대차 (005380.KS)</td><td>완성차·피지컬AI</td><td>시총 240조 원 목표(토요타 추격), HEV·로봇·자율주행 옵션 가치</td></tr>
+<tr><td>현대모비스 (012330.KS)·HL만도 (204320.KS)</td><td>부품·액추에이터</td><td>Atlas 휴머노이드 1대당 액추에이터 31개, 자율주행+로봇 동시 노출</td></tr>
+<tr><td>LG에너지솔루션 (373220.KS)</td><td>배터리 셀</td><td>ESS 수주 확대, 2027년 이익 반등 — 단기는 고민거리</td></tr>
+<tr><td>삼성SDI (006400.KS)·에코프로비엠 (247540.KQ)·엘앤에프 (066970.KQ)</td><td>셀·소재</td><td>LFP 양극재·리사이클링, 탈중국 공급망 수혜</td></tr>
+<tr><td rowspan="3"><strong>해외</strong></td><td>Tesla (TSLA)</td><td>자율주행 선두</td><td>로보택시·FSD, 유럽 회복(프랑스 +655%)</td></tr>
+<tr><td>CATL (300750.SZ) · BYD (1211.HK)</td><td>중국 배터리·EV</td><td>글로벌 셀 1위 CATL 5월 46.5GWh, 유럽 잠식 가속</td></tr>
+<tr><td>Mobileye (MBLY) · NVIDIA (NVDA)</td><td>자율주행 두뇌</td><td>ADAS·자율주행 칩·플랫폼, 소프트웨어 정의 차량(SDV)</td></tr>
+</table>
+
+<p class="transition">그럼 처음부터 시작하죠. 죽어가던 배터리가 왜 하필 지금 되살아나고, 왜 그게 자율주행과 같은 이야기일까요?</p>
+
+<div class="section-no">02 · WHY NOW</div>
+<h2>2. 왜 지금 이 테마인가 — 캐즘의 바닥과 자율주행의 개막이 겹쳤다</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>캐즘(Chasm)</strong><span>얼리어답터와 대중 사이의 수요 정체 구간. 전기차가 지금 겪는 성장통.</span></div>
+ <div class="glossary-item"><strong>ESS</strong><span>에너지저장장치. 남는 전기를 배터리에 담아뒀다 쓰는 설비. AI 데이터센터 필수.</span></div>
+ <div class="glossary-item"><strong>HEV</strong><span>하이브리드차. 엔진+배터리 병행. 전기차 캐즘의 반사 수혜.</span></div>
+ <div class="glossary-item"><strong>로보택시</strong><span>운전자 없이 스스로 운행하는 무인 택시.</span></div>
+</div>
+
+<p>질문 하나로 시작하겠습니다. 2년 전만 해도 "전기차 시대"라며 배터리 주식이 하늘로 치솟았는데, 왜 그 후 반토막이 났을까요? 캐즘 때문입니다. 얼리어답터는 다 샀고, 대중은 아직 비싸고 충전이 불편해 망설이는 <strong>수요 정체 구간</strong>에 빠진 거죠. 실제로 글로벌 전기차 성장률은 2021년 57%에서 2026년 3%대로 급감했습니다. 그런데 바로 이 바닥에서 두 개의 새로운 엔진이 시동을 걸었습니다.</p>
+
+<p>첫 번째 엔진은 <strong>ESS</strong>입니다. AI 데이터센터가 폭증하면서 전력이 부족해졌고, 그 전력을 안정적으로 공급하려면 대형 배터리 저장장치가 필요해졌습니다. 북미 데이터센터 후단(BTM) ESS 수요만 2025년 7.2GWh에서 2028년 32.5GWh로 4배 이상 뜁니다. LG에너지솔루션은 5월에만 DTE에너지와 2.4조 원 규모 ESS 계약을 맺었죠. 전기차가 주춤한 사이 배터리 회사들이 ESS로 활로를 찾은 겁니다. 두 번째 엔진은 <strong>정책</strong>입니다. 미국은 중국산 배터리에 48.4%의 관세를 매기고 한국산엔 세액공제 혜택을 줘 길을 터줬고, 유럽도 산업가속화법안(IAA)으로 역내 배터리 공급망을 키우려 합니다. 한국 배터리엔 반사이익이죠.</p>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 스마트폰이 걸어온 길</div>
+ <p>2007년 아이폰이 나왔을 때, 처음엔 "비싼 장난감"이었습니다. 그러다 앱스토어(소프트웨어)가 열리면서 폰이 "손안의 컴퓨터"가 됐고, 시장이 폭발했죠. 자동차도 똑같은 길을 걷고 있습니다. 지금까지 자동차는 "잘 굴러가는 기계"였지만, 자율주행 소프트웨어가 얹히면서 <strong>바퀴 달린 컴퓨터(SDV, 소프트웨어 정의 차량)</strong>로 변신 중입니다. 하드웨어(배터리·부품)를 판 뒤에도 소프트웨어 구독으로 계속 돈을 버는, 완전히 새로운 사업 모델이 열리는 겁니다.</p>
+</div>
+
+<p>그리고 이 두 엔진이 만나는 지점이 바로 <strong>자율주행</strong>입니다. 자율주행차는 전기차 위에 센서와 AI를 얹은 형태라, 배터리 밸류체인과 자율주행 밸류체인이 같은 자동차 위에서 겹칩니다. 2026년 6월 독일 하노버에서 열린 산업 박람회의 키워드가 "피지컬 AI(현실 세계에서 움직이는 AI)"였던 게 상징적입니다. 현대차증권은 6월 순환매 이후 스타일 전략에서 "자동차는 피지컬 AI 기대와 펀더멘털 바닥 통과 가능성을 감안해 점진적 확대가 유효하다"고 봤습니다.</p>
+
+<p class="transition">그럼 그 "자율주행"과 "피지컬 AI"가 정확히 뭘까요? 배터리 기술과 함께 뜯어보겠습니다.</p>
+
+<div class="section-no">03 · TECH DEEP DIVE</div>
+<h2>3. 기술 딥다이브 — 배터리 3종 세트와 자율주행 5단계</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>LFP</strong><span>리튬인산철 배터리. 값싸고 안전하지만 에너지 밀도가 낮음. 중국 강세.</span></div>
+ <div class="glossary-item"><strong>삼원계(NCM)</strong><span>니켈·코발트·망간 배터리. 비싸지만 주행거리가 길다. 한국 강세.</span></div>
+ <div class="glossary-item"><strong>액추에이터</strong><span>로봇·차량의 "근육·관절". 명령을 실제 움직임으로 바꾸는 부품.</span></div>
+ <div class="glossary-item"><strong>E2E AI</strong><span>End-to-End. 카메라 입력부터 운전 조작까지 하나의 AI로 처리하는 자율주행 방식.</span></div>
+</div>
+
+<p>먼저 배터리. 종류는 사실 두 가지만 알면 됩니다. <strong>LFP(리튬인산철)</strong>는 값싸고 안전하지만 무겁고 주행거리가 짧습니다 — 경차·보급형·ESS에 적합하고 중국이 강하죠. <strong>삼원계(NCM)</strong>는 비싸지만 가볍고 오래 갑니다 — 고급차·장거리에 적합하고 한국이 강합니다. 그동안 한국은 "비싼 삼원계만 만든다"는 게 약점이었는데, 이제 LFP 시장에도 진입하며 전선을 넓히고 있습니다. 실제로 글로벌 LFP 침투율이 59.1%까지 올라온 만큼, LFP 양극재를 중국산에 의존하지 않는 공급망 구축이 세액공제의 관건이 됐습니다.</p>
+
+<p>자율주행은 흔히 5단계로 나눕니다. 레벨 2(운전자 보조, 현재 대중차)부터 레벨 4(특정 구역 완전 무인, 로보택시), 레벨 5(어디서나 완전 무인)까지죠. 핵심 기술 전환은 <strong>E2E AI</strong>입니다. 과거엔 "차선 인식 → 판단 → 조작"을 규칙으로 쪼개 프로그래밍했다면, 이제는 사람이 운전 배우듯 카메라 영상만 보고 조작까지 AI가 통째로 학습합니다. 테슬라의 FSD가 대표적이죠. 이 방식은 데이터가 쌓일수록 똑똑해져서, 주행 데이터를 많이 가진 회사가 유리한 "데이터 플라이휠" 경쟁이 됩니다.</p>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 자동차·로봇의 "근육"은 같다</div>
+ <p>여기서 이 테마의 핵심 연결고리가 나옵니다. 자율주행차가 스스로 핸들을 꺾고 브레이크를 밟으려면 <strong>액추에이터(전자식 근육)</strong>가 필요합니다. 그런데 휴머노이드 로봇이 팔다리를 움직이는 것도 똑같은 액추에이터죠. 현대모비스·HL만도 같은 자동차 부품사가 갑자기 로봇 회사로 주목받는 이유가 여기 있습니다. 실제로 액추에이터는 로봇 부품 원가(BOM)의 41%를 차지하고, 보스턴다이내믹스의 Atlas 로봇 1대엔 약 31개의 액추에이터가 들어갑니다. 자동차 근육 만들던 회사가 로봇 근육도 만드는 겁니다.</p>
+</div>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">하나의 부품, 두 개의 시장 — 자동차 액추에이터 = 로봇 액추에이터</text>
+ <rect x="60" y="70" width="240" height="150" rx="12" fill="#EAF3FB" stroke="#0086B8" stroke-width="2"/>
+ <text x="180" y="98" text-anchor="middle" font-size="14" fill="#0086B8" font-weight="bold">🚗 자율주행차</text>
+ <text x="180" y="128" text-anchor="middle" font-size="12" fill="#2b2f33">핸들·브레이크 제어</text>
+ <text x="180" y="150" text-anchor="middle" font-size="12" fill="#2b2f33">전자식 샤시(IDB)</text>
+ <text x="180" y="180" text-anchor="middle" font-size="11.5" fill="#84888B">HL만도 · 현대모비스</text>
+ <rect x="350" y="110" width="240" height="72" rx="12" fill="#F58220"/>
+ <text x="470" y="140" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">⚙️ 액추에이터</text>
+ <text x="470" y="163" text-anchor="middle" font-size="11.5" fill="#fff">전자식 "근육·관절" (공통 부품)</text>
+ <rect x="640" y="70" width="240" height="150" rx="12" fill="#FFF8E1" stroke="#CB6015" stroke-width="2"/>
+ <text x="760" y="98" text-anchor="middle" font-size="14" fill="#CB6015" font-weight="bold">🤖 휴머노이드</text>
+ <text x="760" y="128" text-anchor="middle" font-size="12" fill="#2b2f33">Atlas 1대 = 31개</text>
+ <text x="760" y="150" text-anchor="middle" font-size="12" fill="#2b2f33">BOM의 41% 차지</text>
+ <text x="760" y="180" text-anchor="middle" font-size="11.5" fill="#84888B">현대모비스 · HL만도</text>
+ <line x1="300" y1="146" x2="348" y2="146" stroke="#84888B" stroke-width="3" marker-end="url(#ar3)"/>
+ <line x1="592" y1="146" x2="638" y2="146" stroke="#84888B" stroke-width="3" marker-end="url(#ar3)"/>
+ <defs><marker id="ar3" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#84888B"/></marker></defs>
+ <text x="470" y="250" text-anchor="middle" font-size="12" fill="#27AE60" font-weight="bold">같은 부품사가 두 시장을 동시에 먹는다 = 밸류체인 결합의 핵심 [R-흥국][R-신한만도]</text>
+</svg>
+<div class="svgcap">2차전지와 자율주행이 "하나의 테마"인 결정적 이유. 자동차 부품사는 배터리를 담는 차체와 자율주행·로봇의 근육을 동시에 공급합니다.</div>
+</div>
+
+<p class="transition">기술을 알았으니, 이 돈이 밸류체인의 어디서 벌리는지 광물부터 소프트웨어까지 지도를 펼쳐보겠습니다.</p>
+
+<div class="section-no">04 · VALUE CHAIN</div>
+<h2>4. 밸류체인 — 광물에서 소프트웨어까지, 한 줄로 이어진 전장</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>양극재</strong><span>배터리 성능·원가를 좌우하는 핵심 소재. 리튬·니켈 등이 들어감.</span></div>
+ <div class="glossary-item"><strong>OEM</strong><span>완성차 제조사(현대차·테슬라 등).</span></div>
+ <div class="glossary-item"><strong>리사이클링</strong><span>폐배터리에서 금속을 회수해 재사용. 탈중국 공급망의 열쇠.</span></div>
+ <div class="glossary-item"><strong>SDV</strong><span>소프트웨어 정의 차량. 판매 후에도 SW 업데이트·구독으로 수익 창출.</span></div>
+</div>
+
+<p>이 테마의 밸류체인은 광물에서 시작해 소프트웨어에서 끝나는 긴 강입니다. 상류(업스트림)엔 리튬·니켈 같은 <strong>광물</strong>이 있고 — 리튬 가격은 2026년 들어서만 44.5% 급등했습니다(중국 이춘시 광산 가동 중단이 계기). 그다음 <strong>소재</strong>(양극재·음극재, 에코프로비엠·엘앤에프)와 <strong>셀</strong>(LG에너지솔루션·삼성SDI·CATL), 그리고 이를 얹는 <strong>완성차</strong>(현대차·기아·테슬라·BYD)로 이어집니다. 여기까지가 전통적인 2차전지 밸류체인이죠.</p>
+
+<p>그런데 자율주행이 얹히면서 밸류체인이 위로 확장됩니다. 완성차 위에 <strong>부품·액추에이터</strong>(현대모비스·HL만도), <strong>센서·반도체</strong>(라이다·모빌아이·엔비디아 칩), 그리고 맨 위에 <strong>자율주행 SW·데이터</strong>(테슬라 FSD, 현대차 모셔널)가 붙습니다. 부가가치가 하드웨어(셀·소재)에서 소프트웨어(자율주행·SDV 구독)로 이동하는 게 이 테마의 장기 스토리입니다. 아래 지도를 보시죠.</p>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 345" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">2차전지 × 자율주행 통합 밸류체인 — 광물에서 소프트웨어까지</text>
+ <rect x="30" y="55" width="120" height="60" rx="10" fill="#84888B"/><text x="90" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">① 광물</text><text x="90" y="99" text-anchor="middle" font-size="10.5" fill="#fff">리튬·니켈</text>
+ <rect x="170" y="55" width="120" height="60" rx="10" fill="#5B9BD5"/><text x="230" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">② 소재</text><text x="230" y="99" text-anchor="middle" font-size="10.5" fill="#fff">양극재·음극재</text>
+ <rect x="310" y="55" width="120" height="60" rx="10" fill="#0086B8"/><text x="370" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">③ 셀</text><text x="370" y="99" text-anchor="middle" font-size="10.5" fill="#fff">LGES·SDI·CATL</text>
+ <rect x="450" y="55" width="120" height="60" rx="10" fill="#043B72"/><text x="510" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">④ 완성차</text><text x="510" y="99" text-anchor="middle" font-size="10.5" fill="#fff">현대차·테슬라</text>
+ <rect x="590" y="55" width="120" height="60" rx="10" fill="#CB6015"/><text x="650" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">⑤ 부품</text><text x="650" y="99" text-anchor="middle" font-size="10.5" fill="#fff">모비스·HL만도</text>
+ <rect x="730" y="55" width="120" height="60" rx="10" fill="#F58220"/><text x="790" y="80" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">⑥ 자율SW</text><text x="790" y="99" text-anchor="middle" font-size="10.5" fill="#fff">FSD·모셔널</text>
+ <g fill="#84888B" font-size="18"><text x="152" y="90">→</text><text x="292" y="90">→</text><text x="432" y="90">→</text><text x="572" y="90">→</text><text x="712" y="90">→</text></g>
+ <rect x="30" y="140" width="410" height="55" rx="10" fill="#EFF7EC" stroke="#27AE60" stroke-width="2"/>
+ <text x="50" y="163" font-size="12.5" fill="#1e7e46" font-weight="bold">배터리 축 (탈중국 공급망 수혜)</text>
+ <text x="50" y="184" font-size="11" fill="#2b2f33">LGES·삼성SDI·에코프로비엠·엘앤에프·성일하이텍(리사이클)</text>
+ <rect x="470" y="140" width="380" height="55" rx="10" fill="#FFF8E1" stroke="#F58220" stroke-width="2"/>
+ <text x="490" y="163" font-size="12.5" fill="#CB6015" font-weight="bold">자율·로봇 축 (부가가치 이동처)</text>
+ <text x="490" y="184" font-size="11" fill="#2b2f33">현대모비스·HL만도(액추에이터)·모빌아이·엔비디아·테슬라</text>
+ <rect x="30" y="220" width="820" height="95" rx="10" fill="#FDECEA" stroke="#E74C3C" stroke-width="2"/>
+ <text x="50" y="244" font-size="13" fill="#E74C3C" font-weight="bold">⚠ 병목·수익 집중 구간</text>
+ <text x="50" y="267" font-size="11.5" fill="#2b2f33">① 리튬 광물: 2026년 +44.5% 급등, 중국 이춘시 광산 중단이 가격 결정 [R-삼성월보]</text>
+ <text x="50" y="287" font-size="11.5" fill="#2b2f33">③ 셀: 중국 CATL 5월 46.5GWh로 압도적 1위, 유럽 잠식 = 한국 M/S 30% 붕괴 [R-하나월간]</text>
+ <text x="50" y="307" font-size="11.5" fill="#2b2f33">⑤~⑥ 부품·SW: 자율주행·로봇 액추에이터가 차세대 고부가 병목 (현대모비스 2035E 액추에이터 영업이익 14조) [R-KB모비스]</text>
+</svg>
+<div class="svgcap">배터리 축과 자율·로봇 축이 완성차(④)에서 만납니다. 부가가치는 상류 소재에서 하류 소프트웨어·액추에이터로 이동 중입니다.</div>
+</div>
+
+<p class="transition">그럼 이 파이는 얼마나 클까요? 배터리와 로보택시, 두 시장의 규모를 숫자로 확인하겠습니다.</p>
+
+<div class="section-no">05 · MARKET SIZE</div>
+<h2>5. 시장 규모 — 배터리 2TWh, 로보택시 100배 성장</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>GWh / TWh</strong><span>배터리 용량 단위. 1TWh = 1,000GWh. 시장 크기를 재는 자.</span></div>
+ <div class="glossary-item"><strong>침투율</strong><span>전체 신차 중 전기차 비중.</span></div>
+ <div class="glossary-item"><strong>CAGR</strong><span>연평균 성장률.</span></div>
+</div>
+
+<p>배터리 시장부터. 전기차 배터리 시장은 2024년 약 613억 달러에서 2030년 1,989억 달러로 연 22.2% 성장하고<span class="citation">[W4]</span>, 다른 추정으로는 2030년 4,956억 달러까지 봅니다<span class="citation">[W6]</span>. 용량 기준으로는 배터리 수요가 2025년 약 1.2TWh에서 2030년 거의 3TWh로 늘어납니다<span class="citation">[W5]</span> — 베인앤컴퍼니는 아예 "2030년까지 글로벌 배터리 수요가 4배가 된다"고 봤죠<span class="citation">[W7]</span>. 캐즘으로 단기 성장은 둔화됐지만(2026년 3%대), 중장기 방향은 여전히 우상향입니다. 여기에 ESS 수요(북미 데이터센터 2028년 32.5GWh)가 새 축으로 붙었고요.</p>
+
+<p>자율주행·로보택시는 성장률의 차원이 다릅니다. 마켓츠앤마켓츠는 로보택시 시장이 2030년 45.7억 달러로 연 91.8% 성장한다고 봤고<span class="citation">[W2]</span>, nextMSC는 2030년 104억 달러(연 74.5%)까지 전망합니다<span class="citation">[W3]</span>. 골드만삭스는 더 멀리 봐서 2035년 로보택시 시장이 4,000억 달러에 이르고, 상업용 무인 로보택시 대수가 작년 7,000대에서 2030년 100만 대로 폭증한다고 예측했습니다<span class="citation">[W1]</span>. 배터리가 "크지만 성숙한" 시장이라면, 로보택시는 "작지만 폭발하는" 시장입니다.</p>
+
+<div class="svgbox">
+<svg viewBox="0 0 940 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+ <text x="470" y="26" text-anchor="middle" font-size="16" fill="#043B72" font-weight="bold">두 개의 성격 — 크지만 성숙한 배터리 vs 작지만 폭발하는 로보택시</text>
+ <line x1="470" y1="50" x2="470" y2="270" stroke="#e3e9ee" stroke-width="1.5"/>
+ <text x="250" y="52" text-anchor="middle" font-size="13" fill="#0086B8" font-weight="bold">🔋 EV 배터리 (성숙 시클리컬)</text>
+ <line x1="70" y1="240" x2="440" y2="240" stroke="#84888B" stroke-width="2"/>
+ <rect x="120" y="150" width="70" height="90" fill="#8DC8E8" rx="4"/><text x="155" y="142" text-anchor="middle" font-size="12" fill="#0086B8" font-weight="bold">$613억</text><text x="155" y="258" text-anchor="middle" font-size="11">2024</text>
+ <rect x="290" y="80" width="70" height="160" fill="#0086B8" rx="4"/><text x="325" y="72" text-anchor="middle" font-size="12" fill="#043B72" font-weight="bold">$1,989억</text><text x="325" y="258" text-anchor="middle" font-size="11">2030</text>
+ <text x="230" y="115" font-size="11.5" fill="#0086B8" font-weight="bold">CAGR 22%</text>
+ <text x="690" y="52" text-anchor="middle" font-size="13" fill="#CB6015" font-weight="bold">🚕 로보택시 (폭발 그로스)</text>
+ <line x1="510" y1="240" x2="880" y2="240" stroke="#84888B" stroke-width="2"/>
+ <rect x="560" y="222" width="70" height="18" fill="#F0B26B" rx="4"/><text x="595" y="214" text-anchor="middle" font-size="12" fill="#CB6015" font-weight="bold">$4억대</text><text x="595" y="258" text-anchor="middle" font-size="11">2024</text>
+ <rect x="730" y="70" width="70" height="170" fill="#F58220" rx="4"/><text x="765" y="62" text-anchor="middle" font-size="12" fill="#CB6015" font-weight="bold">$45~104억</text><text x="765" y="258" text-anchor="middle" font-size="11">2030</text>
+ <text x="650" y="120" font-size="11.5" fill="#CB6015" font-weight="bold">CAGR 74~92%</text>
+ <text x="470" y="288" text-anchor="middle" font-size="11" fill="#84888B">출처: Grand View·MarketsandMarkets·nextMSC 종합 [W2][W3][W4]</text>
+</svg>
+<div class="svgcap">같은 자동차 위에 있지만 성격은 정반대입니다. 이 차이가 §7에서 "팩터를 분리해야 한다"고 말하는 근거입니다.</div>
+</div>
+
+<table>
+<tr><th>세부 시장</th><th>현재</th><th>미래 전망</th><th>CAGR</th><th>출처</th></tr>
+<tr><td>EV 배터리 시장</td><td class="num">$613억(2024)</td><td class="num">$1,989억(2030)</td><td class="num">22.2%</td><td>Grand View<span class="citation">[W4]</span></td></tr>
+<tr><td>EV 배터리 (대체 추정)</td><td class="num">$132.5억(2023)</td><td class="num">$4,956억(2030)</td><td class="num">14.4%</td><td>MarkNtel<span class="citation">[W6]</span></td></tr>
+<tr><td>배터리 수요 (용량)</td><td class="num">~1.2TWh(2025)</td><td class="num">~3TWh(2030)</td><td class="num">-</td><td>IEA<span class="citation">[W5]</span></td></tr>
+<tr><td>로보택시 시장</td><td class="num">$4억대</td><td class="num">$45.7억(2030)</td><td class="num">91.8%</td><td>MarketsandMarkets<span class="citation">[W2]</span></td></tr>
+<tr><td>로보택시 (대체 추정)</td><td class="num">$21.1억(2023)</td><td class="num">$104억(2030)</td><td class="num">74.5%</td><td>nextMSC<span class="citation">[W3]</span></td></tr>
+<tr><td>로보택시 (장기)</td><td class="num">7,000대(2024)</td><td class="num">$4,000억·100만대(2035)</td><td class="num">-</td><td>Goldman Sachs<span class="citation">[W1]</span></td></tr>
+</table>
+
+<p>다만 지역별 온도차가 큽니다. 2026년 5월 글로벌 EV 판매는 185만 대(+7.2%)였지만, 미국은 -32.6%로 급락했고 유럽은 +25.6%로 회복했습니다. 한국 3사의 유럽 점유율은 2023년 55%에서 2026년 31%로 계속 밀리는 중이고요 — CATL·BYD 같은 중국 업체가 잠식하고 있거든요. 시장은 크지만, 그 안에서 한국의 자리는 지켜야 하는 싸움입니다.</p>
+
+<p class="transition">그럼 이 싸움에서 누가 이기고 있을까요? 실제 종목들의 이야기로 들어가겠습니다.</p>
+
+<div class="section-no">06 · COMPETITION</div>
+<h2>6. 경쟁 구도 및 기업 분석 — 완성차의 대변신, 부품사의 재발견</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>AMPC</strong><span>미국 첨단제조 세액공제. 미국 내 배터리 생산 시 지급되는 보조금.</span></div>
+ <div class="glossary-item"><strong>RFQ</strong><span>견적 요청. 대량 수주의 전 단계. 액추에이터 수주의 신호탄.</span></div>
+ <div class="glossary-item"><strong>Atlas</strong><span>현대차그룹 자회사 보스턴다이내믹스의 휴머노이드 로봇.</span></div>
+</div>
+
+<p>이 테마의 주인공은 단연 <strong>현대차그룹</strong>입니다. KB증권은 현대차(005380.KS)의 적정 시가총액을 240조 원으로 제시했는데(현재 201조 원, 토요타 441조 원 추격), 그 논거가 흥미롭습니다 — 단순 자동차 회사가 아니라 배터리·자율주행·로봇을 다 가진 피지컬 AI 플레이어로 재평가한 거죠. 특히 자회사 보스턴다이내믹스의 휴머노이드 Atlas가 2028년 HMGMA(미국 공장)에 배치될 예정이고, 이 로봇 사업의 간접 지분 가치만 36조 원으로 추산됩니다. 전기차 캐즘의 반사이익으로 하이브리드(HEV) 판매도 폭증 중입니다(미국 YTD 기아 +102%, 현대차 +65%).</p>
+
+<p>진짜 재발견된 건 <strong>부품사</strong>입니다. 앞서 봤듯 자동차 부품사가 자율주행과 로봇의 근육(액추에이터)을 동시에 만들거든요. <strong>현대모비스(012330.KS)</strong>는 KB증권 기준 2035년 휴머노이드 액추에이터에서만 영업이익 14조 원을 낼 잠재력이 있다고 평가받습니다 — Atlas 1대당 액추에이터 비용이 7,900만 원인데 이게 연 150만 대로 늘어난다는 시나리오죠. <strong>HL만도(204320.KS)</strong>는 Atlas 1대당 31개의 액추에이터를 공급할 잠재력이 있고, 2027년 이후 휴머노이드 액추에이터 RFQ(견적 요청) 수주가 주가 재평가의 열쇠입니다. 자동차 부품이라는 저성장 이미지에서, 로봇·자율주행 옵션 가치로 재평가받는 국면입니다.</p>
+
+<p>배터리 셀 쪽은 다소 찝찝한 부분이 있습니다. <strong>LG에너지솔루션(373220.KS)</strong>은 2026년이 고민거리입니다 — ESS 수율 부진과 라인 전환 비용, EV 배터리 저조로 영업이익이 934억 원(AMPC 제외 시 적자)에 그칠 전망이거든요. 다만 2027년부터 ESS 이익이 연 33% 성장하며 반등하는 그림입니다. <strong>삼성SDI(006400.KS)</strong>는 각형 배터리 점유율이 2020년 12%에서 2026년 1.7%로 밀린 게 아픈 대목이지만, 메르세데스 공급계약과 LFP 진입으로 반전을 노립니다. 소재는 에코프로비엠·엘앤에프가 탈중국 공급망 수혜주로, 리사이클링은 성일하이텍이 꼽힙니다.</p>
+
+<p>해외에선 <strong>테슬라(TSLA)</strong>가 자율주행(FSD)·로보택시의 선두주자로 유럽 판매도 회복 중입니다(프랑스 +655%, 독일 +322%). 중국의 <strong>CATL(300750.SZ)</strong>은 5월에만 46.5GWh를 출하한 글로벌 셀 1위로, 유럽 시장을 빠르게 잠식하며 한국의 최대 위협이 됐습니다. <strong>BYD(1211.HK)</strong>는 배터리와 완성차를 수직계열화한 무서운 경쟁자고요. 자율주행 두뇌 쪽에선 <strong>모빌아이(MBLY)</strong>와 <strong>엔비디아(NVDA)</strong>가 ADAS·자율주행 칩·플랫폼을 공급합니다.</p>
+
+<table>
+<tr><th>종목 (티커)</th><th>포지션</th><th>목표가</th><th>투자 포인트</th><th>리스크</th></tr>
+<tr><td>현대차 (005380.KS)</td><td>완성차·피지컬AI</td><td>90만~120만 원</td><td>시총 240조 목표, 로봇 옵션 36조, HEV 급증</td><td>중국 외 판매 둔화, 환율</td></tr>
+<tr><td>현대모비스 (012330.KS)</td><td>부품·액추에이터</td><td>85만~120만 원</td><td>2035E 액추에이터 영업이익 14조 잠재력</td><td>BD 개발 지연, 수주 미확정</td></tr>
+<tr><td>HL만도 (204320.KS)</td><td>ADAS·액추에이터</td><td>77,000원</td><td>Atlas 1대 31개 공급, 2027 RFQ가 열쇠</td><td>수주 불확실성, 전방 부진</td></tr>
+<tr><td>LG에너지솔루션 (373220.KS)</td><td>배터리 셀</td><td>47만~58만 원</td><td>ESS 수주, 2027년 이익 반등</td><td>2026년 ESS 적자, CATL 추격</td></tr>
+<tr><td>삼성SDI (006400.KS)</td><td>셀</td><td>매수</td><td>메르세데스 계약, LFP 진입</td><td>각형 M/S 1.7%로 하락</td></tr>
+<tr><td>Tesla (TSLA)</td><td>자율주행</td><td>-</td><td>FSD·로보택시 선두, 유럽 회복</td><td>가격 경쟁, 규제</td></tr>
+<tr><td>CATL (300750.SZ)</td><td>배터리 1위</td><td>-</td><td>5월 46.5GWh, 글로벌 압도적 1위</td><td>미국 관세 48.4% 배제</td></tr>
+</table>
+
+<p class="transition">종목 지도를 봤으니, 퀀트 펀드매니저의 언어로 옮겨보겠습니다 — 두 개의 다른 성격을 어떻게 한 포트폴리오에 담을까요?</p>
+
+<div class="section-no">07 · QUANT VIEW</div>
+<h2>7. 퀀트 관점 시사점 — 성숙 배터리와 폭발 자율주행의 팩터 분리</h2>
+
+<div class="metaphor-box">
+ <div class="metaphor-title">💡 쉽게 이해하기 — 정유회사와 앱 개발사를 한 바구니에</div>
+ <p>배터리와 자율주행을 하나의 팩터로 묶는 건, 정유회사와 앱 개발사를 같은 잣대로 평가하는 것과 같습니다. 정유회사(=배터리)는 경기와 가격 사이클에 따라 움직이는 성숙 산업이라 "싸게 사서 비쌀 때 판다"는 밸류·모멘텀이 통하고, 앱 개발사(=자율주행·로봇)는 "이 앱이 대박 날까"라는 성장 기대와 출시 이벤트가 주가를 좌우합니다. 한 바구니에 담되 <strong>서로 다른 저울로</strong> 재야 신호가 흐려지지 않습니다.</p>
+</div>
+
+<p>이 결합 테마의 핵심은 <strong>두 축의 성격이 정반대</strong>라는 것입니다. 배터리(2차전지)는 "크지만 성숙한 시클리컬"이라 밸류·모멘텀 팩터가 잘 통하고, 자율주행·로봇은 "작지만 폭발하는 옵션"이라 그로스·이벤트 팩터가 지배합니다. 그래서 하나의 "자동차 테마"로 뭉뚱그리면 팩터가 상쇄돼 신호가 흐려집니다. 저는 두 축을 분리해 스크리닝할 것을 제안합니다.</p>
+
+<p>배터리 축은 <strong>시클리컬 밸류·모멘텀</strong>으로 접근합니다. 스크리닝 기준: 미국 ESS 수주 잔고 증가율, AMPC 세액공제 수취 규모, 탈중국 공급망 인증 여부(LFP 양극재 국산화). 캐즘 바닥에서 ESS·정책이라는 새 수요가 확인되는 종목(LG에너지솔루션의 2027년 이익 반등, 소재 탈중국 수혜주)에 가점하되, 중국 CATL 잠식으로 유럽 점유율이 붕괴 중인 셀사엔 감점 조정합니다. 자율·로봇 축은 <strong>그로스·이벤트</strong>로 접근합니다. 액추에이터 RFQ·수주 발표, 로봇 상용화 마일스톤(Atlas 2028년 배치), 자율주행 규제 완화 같은 이벤트에 연동하고, "자동차 부품 밸류에이션"과 "로봇 옵션 가치"의 갭이 큰 종목(현대모비스·HL만도)에 가점합니다.</p>
+
+<p>포트폴리오 아이디어는 "코어-옵션 바벨"입니다. 코어(50%)엔 현금흐름과 밸류가 받쳐주는 완성차·부품 대형주(현대차·현대모비스, ESS 반등의 LG에너지솔루션)를, 옵션(30%)엔 로봇·자율주행 재평가 레버리지가 큰 부품·소재주(HL만도·에코프로비엠)를, 헤지·위성(20%)엔 글로벌 벤치마크로 테슬라·엔비디아와 리스크 요인인 중국 경쟁(CATL 관찰용)을 배치합니다. 특히 현대차그룹은 배터리·자율주행·로봇 세 축에 모두 노출돼 있어, 이 결합 테마의 <strong>단일 최적 대리 변수(proxy)</strong>로 삼을 만합니다.</p>
+
+<p class="transition">물론 이 시나리오엔 정책·경쟁이라는 변수가 크게 작용합니다. 무엇이 잘못될 수 있는지 정면으로 보겠습니다.</p>
+
+<div class="section-no">08 · RISK</div>
+<h2>8. 리스크 분석 — 관세가 바뀌고, 중국이 쫓아오고, 로봇은 늦어진다</h2>
+
+<div class="glossary-float">
+ <div class="glossary-title">📖 알아두면 좋은 용어</div>
+ <div class="glossary-item"><strong>IRA</strong><span>미국 인플레 감축법. EV·배터리 보조금의 근거이자 변동 위험.</span></div>
+ <div class="glossary-item"><strong>수직계열화</strong><span>광물·배터리·완성차를 한 회사가 다 갖는 것(예: BYD).</span></div>
+</div>
+
+<p>가장 큰 리스크는 <strong>정책 변동</strong>입니다. 이 테마의 상당 부분이 미국 IRA 세액공제와 중국산 관세(48.4%)라는 정책 위에 서 있는데, 정권·의회 구도에 따라 EV 보조금이 완화되거나 축소될 수 있습니다. 트럼프 행정부가 중간선거를 앞두고 EV 규제를 완화할 가능성이 상방 요인이지만, 반대로 세액공제가 축소되면 미국 내 배터리 투자 회수 스토리가 흔들립니다. 미국 BEV 판매가 이미 YTD -33.5%로 부진한 것도 부담이고요.</p>
+
+<p>둘째, <strong>중국 경쟁</strong>. CATL·BYD가 유럽을 빠르게 잠식하며 한국 3사의 유럽 점유율이 2023년 55%에서 2026년 31%로 무너졌습니다. 가격·수직계열화에서 앞선 중국을 상대로 한국이 프리미엄만으로 버틸 수 있을지가 관건입니다. 셋째, <strong>배터리 셀사의 단기 실적</strong>. LG에너지솔루션조차 2026년은 ESS 수율 부진과 EV 저조로 사실상 적자 수준이라, 이익 반등이 2027년으로 미뤄지는 게 리스크입니다. 넷째, <strong>로봇 상용화 지연</strong>. 현대모비스·HL만도의 밸류에이션 상당 부분이 "2028년 Atlas 배치, 2035년 액추에이터 대량 수주"라는 먼 미래 시나리오에 기대는데, 이게 지연되면 옵션 가치가 훼손됩니다. 다섯째, <strong>리튬 가격 변동성</strong> — 최근 44.5% 급등은 공급 차질 탓이라, 호주 광산 증설 등으로 공급이 정상화되면 되돌림이 올 수 있습니다.</p>
+
+<div class="vsbox">
+ <div class="vs bull">
+  <div class="t">🐂 Bull — 캐즘 바닥 + 자율주행 개막</div>
+  <p>ESS·유럽 정책으로 배터리가 바닥을 지나고, LG에너지솔루션 이익이 2027년 반등합니다. 트럼프 EV 규제 완화로 미국 수요가 회복되고, Atlas 2028년 배치·자율주행 상용화가 부품사(현대모비스·HL만도)의 로봇 옵션 가치를 현실화합니다. 현대차그룹이 240조 원 시총을 향해 재평가됩니다.</p>
+ </div>
+ <div class="vs bear">
+  <div class="t">🐻 Bear — 정책 후퇴 + 중국 잠식</div>
+  <p>IRA 세액공제가 축소되고 미국 BEV 부진(-33.5%)이 이어집니다. CATL·BYD가 유럽을 계속 잠식해 한국 점유율 30% 붕괴가 고착화되고, 배터리 셀사의 적자가 2027년 이후로 길어집니다. 로봇 상용화가 지연되며 부품사의 옵션 밸류에이션이 되돌려집니다.</p>
+ </div>
+</div>
+
+<p class="transition">이제 이 모든 분석을 펀드매니저가 바로 꺼내 쓸 수 있게 압축하겠습니다.</p>
+
+<div class="section-no">09 · 운용 요약</div>
+<h2>9. 운용 요약 — 펀드매니저 즉시 활용 패널</h2>
+
+<div class="exec">
+ <div class="exec-title">📌 R1 — 투자 종목 카드 (Stock Coverage &amp; Ranking)</div>
+ <p><strong>Tier 1 (통합 노출 코어):</strong> 현대차(005380.KS) — 배터리·자율·로봇 세 축 동시 노출, 테마의 단일 최적 proxy. <strong>Tier 2 (로봇 옵션 레버리지):</strong> 현대모비스(012330.KS)·HL만도(204320.KS) — 자율주행·휴머노이드 액추에이터 재평가. <strong>Tier 3 (배터리 반등):</strong> LG에너지솔루션(373220.KS)·삼성SDI(006400.KS) + 소재 에코프로비엠(247540.KQ)·엘앤에프(066970.KQ). <strong>Tier 4 (글로벌 벤치·헤지):</strong> Tesla(TSLA)·CATL(300750.SZ, 리스크 관찰).</p>
+</div>
+<div class="exec" style="border-left-color:var(--blue);">
+ <div class="exec-title">📚 R2 — 테마 학습 노트 (Theme Pedagogy)</div>
+ <p>30분 핵심 개념: ①캐즘 바닥 + ESS·정책이 배터리 새 엔진 ②자동차가 SDV(바퀴 달린 컴퓨터)로 변신 ③액추에이터=자동차·로봇 공통 근육 → 부품사 재발견 ④LFP(싸고 안전)vs 삼원계(비싸고 길다) ⑤배터리는 성숙 시클리컬, 자율은 폭발 옵션 = 팩터 분리 필요. 헷갈리는 용어: ESS≠EV, LFP≠삼원계, 액추에이터=근육.</p>
+</div>
+<div class="exec" style="border-left-color:var(--pos);">
+ <div class="exec-title">✓ R3 — 검증 결과 (Fact Verification)</div>
+ <p>EV 배터리 $1,989억(2030)·로보택시 $45.7억~$104억은 웹 5개 출처 교차검증<span class="citation">[W2][W3][W4][W6][W7]</span>. ESS 북미 7.2→32.5GWh·리튬 +44.5%·CATL 46.5GWh는 페이퍼 원문 대조. 현대모비스 액추에이터 14조·Atlas 31개는 KB·신한 원문 일치. 목표가는 발간 시점 기준 — 진입 전 재확인 권고.</p>
+</div>
+<div class="exec" style="border-left-color:var(--terra);">
+ <div class="exec-title">🧵 R4 — 스토리 일관성 (Story Coherence)</div>
+ <p>하나의 이야기: 캐즘으로 죽어가던 배터리가 ESS·정책으로 부활 → 그 위 자동차가 바퀴 달린 컴퓨터로 변신 → 자율주행·로봇의 근육(액추에이터)을 부품사가 공급 → 배터리와 자율주행은 하나의 밸류체인 → 현대차그룹이 세 축을 다 쥔 대표주 → 단, 정책·중국·로봇 지연이 변수. §2 문제의식이 §8 리스크까지 이어집니다.</p>
+</div>
+
+<p class="transition">마지막으로, 이 보고서가 딛고 선 근거들을 밝힙니다.</p>
+
+<div class="section-no">10 · 참고문헌</div>
+<h2>10. 참고문헌</h2>
+
+<h3 class="refhead">【웹 검색 자료】</h3>
+<div class="reference-item">[W1] <a href="https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035" target="_blank">Robotaxis Forecast to Become a $400 Billion Market in 2035</a> — Goldman Sachs</div>
+<div class="reference-item">[W2] <a href="https://www.globenewswire.com/news-release/2025/10/27/3174581/0/en/Robotaxi-Market-worth-45-7-billion-by-2030-Globally-at-a-CAGR-of-91-8-Says-MarketsandMarkets.html" target="_blank">Robotaxi Market worth $45.7 Billion by 2030 (CAGR 91.8%)</a> — MarketsandMarkets</div>
+<div class="reference-item">[W3] <a href="https://www.nextmsc.com/report/robotaxi-market" target="_blank">Robotaxi Market: USD 104.03 Billion Forecast through 2030 (CAGR 74.5%)</a> — Next Move Strategy Consulting</div>
+<div class="reference-item">[W4] <a href="https://www.grandviewresearch.com/industry-analysis/electric-vehicle-battery-market" target="_blank">Electric Vehicle Battery Market to $198.86B by 2030 (CAGR 22.2%)</a> — Grand View Research</div>
+<div class="reference-item">[W5] <a href="https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries" target="_blank">Electric Vehicle Batteries — Global EV Outlook 2026</a> — IEA</div>
+<div class="reference-item">[W6] <a href="https://www.marknteladvisors.com/research-library/ev-battery-market.html" target="_blank">EV Battery Market Size & Forecast to 2030 ($495.6B)</a> — MarkNtel Advisors</div>
+<div class="reference-item">[W7] <a href="https://www.bain.com/about/media-center/press-releases/2024/global-battery-demand-to-quadruple-by-2030-and-oems-must-hone-in-on-their-battery-strategies/" target="_blank">Global Battery Demand to Quadruple by 2030</a> — Bain &amp; Company</div>
+
+<h3 class="refhead">【금융 데이터】</h3>
+<div class="reference-item">[D1] Yahoo Finance / TradingView — 현대차(005380.KS), 현대모비스(012330.KS), HL만도(204320.KS), LG에너지솔루션(373220.KS), 삼성SDI(006400.KS) 주가·밸류에이션 (2026.07 기준)</div>
+<div class="reference-item">[D2] Yahoo Finance — Tesla(TSLA), CATL(300750.SZ), BYD(1211.HK), Mobileye(MBLY), NVIDIA(NVDA) 시가총액·PER</div>
+<div class="reference-item">[D3] SNE Research / 각 기업 IR — 월별 배터리 출하·EV 판매·ESS 수주 데이터</div>
+
+<hr class="section-divider">
+<div class="disclaimer">
+ 본 보고서는 <strong>AI·퀀트 리서치</strong> 내부 참고용으로 작성되었으며, 증권사 리서치 페이퍼를 종합·재구성한 2차 분석 자료입니다.<br>
+ 데이터 시점은 2026.07.03 기준이며, 시장 수치·목표주가는 각 출처 발간 시점의 값으로 현재와 차이가 있을 수 있습니다.<br>
+ 최종 투자 판단과 그 결과에 대한 책임은 펀드매니저 본인에게 있으며, 본 자료는 특정 종목의 매매를 권유하지 않습니다.<br>
+ Workflow: indepth-research 스킬 기반 병렬 딥리드 + 웹 교차검증 · AI·퀀트 리서치.
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>데일리 시황 | 2026-07-03 (전일 2026-07-02 기준)</title>
+<style>
+:root{
+  --orange:#F58220; --navy:#043B72; --gold:#F0B26B; --sky:#00A9CE; --blue:#0086B8;
+  --lblue:#8DC8E8; --gray:#84888B; --terra:#AE634E; --dorange:#CB6015;
+  --up:#D91E2E; --down:#1660C9; --bg:#F8F9FA;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"KoPub돋움체_Pro Medium","KoPubDotum Medium","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  background:var(--bg); color:#2b2f33; line-height:1.75; font-size:15px;}
+strong,b,th{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-weight:normal;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 60px;}
+/* 헤더 배너 */
+.banner{background:linear-gradient(120deg,var(--navy) 0%,var(--blue) 60%,var(--sky) 100%);
+  color:#fff;border-radius:0 0 18px 18px;padding:38px 42px 30px;margin-bottom:26px;}
+.banner .kicker{font-size:.85em;letter-spacing:.18em;color:var(--gold);margin-bottom:6px;}
+.banner h1{font-size:2em;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;margin-bottom:8px;}
+.banner .meta{font-size:.9em;color:#dcecf7;margin-bottom:14px;}
+.banner .hook{font-size:1.08em;background:rgba(255,255,255,.12);border-left:4px solid var(--orange);
+  padding:10px 16px;border-radius:6px;}
+/* 대시보드 카드 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:18px 0 8px;}
+.card{background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 2px 8px rgba(4,59,114,.08);border-top:3px solid var(--navy);}
+.card .lbl{font-size:.8em;color:var(--gray);}
+.card .val{font-size:1.32em;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;letter-spacing:-.01em;}
+.card .chg{font-size:.88em;}
+.card .asof{font-size:.72em;color:#aab0b6;}
+.up{color:var(--up);} .down{color:var(--down);} .flat{color:var(--gray);}
+/* 섹션 */
+.section-no{color:var(--orange);font-size:.82em;letter-spacing:.14em;margin:40px 0 4px;}
+h2{color:var(--navy);font-size:1.45em;border-bottom:3px solid var(--orange);padding-bottom:8px;margin-bottom:18px;
+  font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;font-weight:normal;}
+h3{color:var(--blue);font-size:1.12em;margin:26px 0 10px;}
+p{margin-bottom:13px;}
+/* 테이블 */
+table{width:100%;border-collapse:collapse;background:#fff;margin:14px 0 20px;font-size:.92em;
+  box-shadow:0 2px 8px rgba(4,59,114,.07);border-radius:10px;overflow:hidden;}
+th{background:var(--navy);color:#fff;padding:9px 12px;text-align:left;}
+td{padding:8px 12px;border-bottom:1px solid #eef1f4;}
+tr:hover td{background:#f2f8fc;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;}
+/* 박스류 */
+.take{background:#fff;border-left:5px solid var(--orange);border-radius:8px;padding:18px 22px;
+  box-shadow:0 2px 8px rgba(4,59,114,.07);margin:10px 0 6px;}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0;}
+.vs{background:#fff;border-radius:10px;padding:16px 18px;box-shadow:0 2px 8px rgba(4,59,114,.07);}
+.vs.bear{border-top:4px solid var(--terra);} .vs.bull{border-top:4px solid var(--sky);}
+.vs .t{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;margin-bottom:8px;}
+.vs.bear .t{color:var(--terra);} .vs.bull .t{color:var(--blue);}
+.metaphor-box{background:#FFF8E1;border-left:5px solid #FFB300;border-radius:8px;padding:14px 18px;margin:14px 0;}
+.metaphor-box .metaphor-title{font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;color:#9a6b00;margin-bottom:6px;}
+.transition{color:var(--gray);font-style:italic;margin:18px 0 0;}
+/* 인용 */
+.citation{display:inline;font-size:.72em;color:#2E75B6;vertical-align:super;cursor:pointer;font-family:"KoPub돋움체_Pro Bold","KoPubDotum Bold",sans-serif;}
+.citation:hover{color:#E74C3C;}
+.reference-item{font-size:.88em;padding:4px 0;border-bottom:1px dashed #e3e7ea;}
+.reference-item a{color:var(--blue);text-decoration:none;}
+.reference-item a:hover{color:var(--orange);}
+h3.refhead{color:var(--navy);margin-top:22px;}
+.section-divider{border:none;border-top:2px solid #dfe4e8;margin:40px 0 18px;}
+.disclaimer{font-size:.8em;color:var(--gray);line-height:1.7;}
+.note{font-size:.8em;color:var(--gray);margin-top:-12px;margin-bottom:16px;}
+@media (max-width:760px){.vsbox{grid-template-columns:1fr;}.banner{padding:26px 22px;}}
+body{word-break:keep-all;overflow-wrap:break-word;}
+th,td,p,li,div{word-break:keep-all;overflow-wrap:break-word;}
+</style>
+</head>
+<body>
+<div class="banner">
+  <div class="wrap" style="padding:0;">
+    <div class="kicker">AI·퀀트 리서치 · DAILY MARKET BRIEF</div>
+    <h1>데일리 시황 — 메타의 한 마디, 코스피의 하루</h1>
+    <div class="meta">작성일 2026-07-03 (금) 08:30 KST · 커버리지: 7/2(목) 한국시장 종가 + 7/2(현지) 미국 정규장 마감 확정치 · 웹 교차검증 기반</div>
+    <div class="hook">코스피 -7.89%, 하반기 이틀 만에 1,000p 증발. 그런데 간밤 다우는 사상 최고가를 새로 썼습니다. 문제는 '시장'이 아니라 '반도체 쏠림'이었다는 얘기죠.</div>
+  </div>
+</div>
+<div class="wrap">
+
+<div class="section-no">01 · DASHBOARD</div>
+<h2>1. 마켓 대시보드 — 숫자로 보는 어제</h2>
+
+<div class="cards">
+  <div class="card" style="border-top-color:var(--orange);"><div class="lbl">KOSPI</div><div class="val down">7,648.09</div><div class="chg down">▼ 655.32p (-7.89%)</div><div class="asof">7/2 종가</div></div>
+  <div class="card" style="border-top-color:var(--orange);"><div class="lbl">KOSDAQ</div><div class="val down">866.72</div><div class="chg down">▼ 62.63p (-6.74%)</div><div class="asof">7/2 종가</div></div>
+  <div class="card"><div class="lbl">S&amp;P500</div><div class="val flat">7,483.24</div><div class="chg flat">보합 (+0.0%)</div><div class="asof">7/2 현지 종가</div></div>
+  <div class="card"><div class="lbl">나스닥</div><div class="val down">25,832.67</div><div class="chg down">▼ -0.80%</div><div class="asof">7/2 현지 종가</div></div>
+  <div class="card"><div class="lbl">다우</div><div class="val up">52,900.07</div><div class="chg up">▲ 594.83p (+1.14%) 사상 최고</div><div class="asof">7/2 현지 종가</div></div>
+  <div class="card"><div class="lbl">필라델피아 반도체(SOX)</div><div class="val down">13,353.28</div><div class="chg down">▼ -6.27%</div><div class="asof">7/1 종가 · 7/2에도 약세 지속(SMH -4.5%)</div></div>
+  <div class="card" style="border-top-color:var(--sky);"><div class="lbl">원/달러</div><div class="val down">1,548.50</div><div class="chg down">▼ 4.00원</div><div class="asof">7/2 서울 종가</div></div>
+  <div class="card" style="border-top-color:var(--sky);"><div class="lbl">WTI</div><div class="val down">$67.59</div><div class="chg down">▼ -1.44% (3일 연속 하락)</div><div class="asof">7/2</div></div>
+  <div class="card" style="border-top-color:var(--sky);"><div class="lbl">美 국채 10Y</div><div class="val">4.479%</div><div class="chg up">▲ +1.4bp</div><div class="asof">7/1 종가</div></div>
+  <div class="card" style="border-top-color:var(--gold);"><div class="lbl">DDR5 16Gb 현물가</div><div class="val up">1개월 +10.8%</div><div class="chg flat">전일 보합</div><div class="asof">7/1, 메리츠 집계</div></div>
+</div>
+<p class="note">※ 등락 색상은 한국 관례(상승 빨강 / 하락 파랑). 본 리포트는 한국시간 08:30 작성 원칙에 따라 미국 지수는 7/2(현지) 정규장 마감 확정치를 사용합니다<span class="citation">[W13][W10]</span>.</p>
+
+<h3>자산별 상세 지표</h3>
+<table>
+<tr><th>구분</th><th>지표</th><th style="text-align:right;">레벨</th><th style="text-align:right;">등락</th><th>기준시점</th><th>비고 / 출처</th></tr>
+<tr><td rowspan="8"><strong>주식</strong></td><td>KOSPI</td><td class="num down">7,648.09</td><td class="num down">-7.89%</td><td>7/2 종가</td><td>매도 사이드카(올해 30번째) </td></tr>
+<tr><td>KOSDAQ</td><td class="num down">866.72</td><td class="num down">-6.74%</td><td>7/2 종가</td><td>사이드카(올해 17번째), 거래대금 7.98조원 </td></tr>
+<tr><td>다우</td><td class="num up">52,900.07</td><td class="num up">+1.14%</td><td>7/2 종가</td><td>+594.83p 사상 최고 경신 — 고용 부진에 인상 우려 후퇴 <span class="citation">[W13][W10]</span></td></tr>
+<tr><td>S&amp;P500</td><td class="num">7,483.24</td><td class="num flat">+0.0%</td><td>7/2 종가</td><td>1p 미만 상승, 전일(7/1)은 7,483.23(-0.22%) <span class="citation">[W13]</span></td></tr>
+<tr><td>나스닥</td><td class="num down">25,832.67</td><td class="num down">-0.80%</td><td>7/2 종가</td><td>반도체 이틀째 약세: SMH -4.5%, 테라다인 -13.6%, KLA -11.5% <span class="citation">[W13]</span></td></tr>
+<tr><td>SOX(반도체)</td><td class="num down">13,353.28</td><td class="num down">-6.27%</td><td>7/1 종가</td><td>2분기 +88% 급등 후 급반락, 7/2에도 반도체 약세 지속 <span class="citation">[W13]</span></td></tr>
+<tr><td>닛케이225</td><td class="num down">68,732.9</td><td class="num down">-2.5%</td><td>7/2 종가</td><td>TOPIX는 +0.1% — 반도체만 급락 </td></tr>
+<tr><td>중국 CSI300</td><td class="num down">4,812.3</td><td class="num down">-3.0%</td><td>7/2 종가</td><td>홍콩 HSCEI +0.6% 탈동조화 </td></tr>
+<tr><td rowspan="4"><strong>금리</strong></td><td>美 10년</td><td class="num">4.479%</td><td class="num up">+1.4bp</td><td>7/1 종가</td><td>워시 의장 완화 발언에도 상승 </td></tr>
+<tr><td>美 2년</td><td class="num">4.174%</td><td class="num up">+0.2bp</td><td>7/1 종가</td><td></td></tr>
+<tr><td>국고 3년</td><td class="num">3.790%</td><td class="num up">+9.3bp</td><td>7/1 종가</td><td>한은 7월 인상 경계, YTD +83.9bp </td></tr>
+<tr><td>국고 10년</td><td class="num">4.183%</td><td class="num down">-2.2bp</td><td>7/2 종가</td><td>7/1 4.205%에서 반락 </td></tr>
+<tr><td rowspan="3"><strong>환율</strong></td><td>원/달러</td><td class="num">1,548.50</td><td class="num down">-4.00원</td><td>7/2 서울 종가</td><td>7/1엔 1,554.90, 장중 1,559.20 — 17년래 최고권 <span class="citation">[W9]</span></td></tr>
+<tr><td>달러인덱스</td><td class="num">101.41</td><td class="num up">+0.23</td><td>7/1</td><td></td></tr>
+<tr><td>엔/달러</td><td class="num">161.83</td><td class="num down">엔 +0.45%</td><td>7/2 도쿄</td><td>고용 부진 + 개입 추정에 161엔 초반까지 </td></tr>
+<tr><td rowspan="3"><strong>상품</strong></td><td>WTI</td><td class="num down">$68.58</td><td class="num down">-1.32%</td><td>7/1 종가</td><td>7/2 $67.59(-1.44%)로 3일 연속 하락, 4개월래 최저 <span class="citation">[W10][W12]</span></td></tr>
+<tr><td>브렌트</td><td class="num down">$71.57</td><td class="num down">-1.85%</td><td>7/1 종가</td><td>이란 종전 후 전쟁 전 수준 복귀 </td></tr>
+<tr><td>금</td><td class="num up">$4,082.40</td><td class="num up">+1.09%</td><td>7/1 종가</td><td></td></tr>
+<tr><td rowspan="3"><strong>DRAM/NAND</strong></td><td>DDR5 16Gb 현물</td><td class="num">1M +10.80%</td><td class="num flat">1D 0.00%</td><td>7/1</td><td>1W +0.36% — 상승세 속 단기 숨 고르기 <span class="citation">[W8]</span></td></tr>
+<tr><td>DDR4 8Gb 현물</td><td class="num">1M +8.26%</td><td class="num up">1D +0.60%</td><td>7/1</td><td></td></tr>
+<tr><td>NAND 64Gb MLC 현물</td><td class="num up">1M +31.04%</td><td class="num flat">1D 0.00%</td><td>7/1</td><td>한 달 새 30%대 급등 </td></tr>
+</table>
+
+<div class="section-no">02 · TODAY'S TAKE</div>
+<h2>2. 오늘의 한 줄 정리</h2>
+<div class="take">
+<p>어제 코스피가 -7.89%로 주저앉은 건 경기나 실적이 무너져서가 아니라, 메타의 'AI 컴퓨트 외부판매' 보도 하나가 "AI 투자가 과잉 아니냐"는 질문으로 번졌기 때문이에요<span class="citation">[W1]</span>. 실제로 같은 날 방산·은행·화장품은 올랐고, 간밤 미국에서는 6월 고용 쇼크(+5.7만 명)가 오히려 금리 인상 우려를 잠재우며 다우가 +1.14%(52,900.07)로 사상 최고가를 새로 썼습니다 — 다만 나스닥은 반도체 이틀째 약세에 -0.8%로 밀렸죠<span class="citation">[W4][W13]</span>. 증권사 컨센서스는 "펀더멘털 훼손이 아닌 쏠림 해소·차익실현"이라는 쪽에 무게가 실려 있고요. 진짜 판정은 7/7 삼성전자 잠정실적과 7월 말 빅테크 CapEx 가이던스에서 나옵니다.</p>
+</div>
+
+<div class="section-no">03 · ISSUE 1</div>
+<h2>3. 메타의 한 마디에 반도체가 무릎 꿇은 날 — 노이즈인가 시그널인가</h2>
+
+<p>회사가 "우리 남는 걸 팔겠다"고 했는데 왜 시장이 뒤집혔을까요? 7/1(현지) 블룸버그가 메타의 클라우드 사업 'Meta Compute' 추진 — 잉여 AI 컴퓨팅 자원과 자사 모델 접근권을 외부에 판매하는 구상 — 을 보도했습니다<span class="citation">[W1]</span>. 메타 주가는 +8.8% 급등했는데, 시장은 정반대의 질문을 던졌어요. "잉여 컴퓨팅이 있다는 것 자체가 AI 투자 과잉의 증거 아니냐"는 거죠. 그 결과 필라델피아 반도체지수 -6.27%, 마이크론 -10.6%(하루 시총 약 2,000억 달러 증발), 코어위브 -13.9%, 네비우스 -17%까지 'AI 인프라 밸류체인'이 통째로 두들겨 맞았습니다. 가격을 20~30% 낮춰 AWS·애저에 도전한다는 관측까지 나오면서 네오클라우드 업체들엔 경쟁 위협이라는 해석도 붙었고요<span class="citation">[W1][W11]</span>.</p>
+
+<div class="metaphor-box">
+<div class="metaphor-title">💡 쉽게 이해하기</div>
+<p>빵집이 "오븐이 남는 시간에 남의 빵도 구워주겠다"고 하면 두 가지 해석이 가능하죠. ① "장사가 안 돼서 오븐이 노는구나"(공급과잉) ② "오븐 돌릴 일이 하도 많아 아예 임대업까지 돈이 되는구나"(수요 강세). 어제 시장은 일단 ①로 반응했지만, 증권사 다수는 ②에 가깝다고 봅니다.</p>
+</div>
+
+<div class="vsbox">
+<div class="vs bear"><div class="t">⚠️ 경계론 — "일회성으로 끝날 이슈가 아니다"</div>
+<p>대신증권은 메타발 'AI 인프라 확장 사이클 종료' 우려가 일회성으로 끝나지 않을 이슈라며, 6월까지 통했던 '하락=매수' 학습효과가 7월엔 무너질 수 있다고 경계합니다. 같은 맥락에서 6월 DRAM·SSD 수출단가가 전월 대비 소폭 하락한 점을 '가격 고점 통과' 신호로 읽는 시각도 있죠. KB증권은 소프트웨어의 AI 수익화가 부각되며 랠리 주도권이 반도체에서 옮겨갈 가능성을 짚었습니다.</p></div>
+<div class="vs bull"><div class="t">✅ 반박론 — "수요 둔화의 증거가 하나도 없다"</div>
+<p>유안타증권은 메모리 수요 둔화를 판단할 4대 변수(하이퍼스케일러 CapEx 하향, HBM 계약 축소, DRAM 가격 둔화, GPU 주문 감소) 중 어느 것도 확인되지 않았다며 저가매수 기회로 봅니다. 메타는 오히려 4월에 CapEx 가이던스를 1,250억~1,450억 달러로 올렸고 6/18엔 크루소에서 1.6GW 컴퓨트를 사들였어요 — 사는 쪽을 병행하는 회사가 공급과잉일 수는 없다는 게 메리츠의 해석입니다. 하나증권은 GPU 임대의 원가 회수가 3.8~5.6개월에 불과하다며 "무릎을 꿇은 건 추진력을 얻기 위함"이라고까지 했고요. 삼성증권도 컴퓨팅 파워는 여전히 절대적 숏티지라며 분할매수를 권합니다.</p></div>
+</div>
+
+<p>정리하면, 하드데이터로 확인된 악재는 아직 '6월 수출단가 소폭 하락' 하나뿐입니다. 나머지는 해석의 영역이에요. 그래서 7/7 삼성전자 잠정실적(컨센서스 영업이익 85조 원대)과 7월 말 메타를 포함한 빅테크 실적의 CapEx 가이던스가 이 논쟁의 1차 판정전이 됩니다.</p>
+
+<p class="transition">그렇다면 이 충격이 국내 시장에서는 정확히 어떻게 소화됐는지, 수급과 업종의 결을 뜯어보겠습니다.</p>
+
+<div class="section-no">04 · ISSUE 2</div>
+<h2>4. 코스피 -7.89% 해부 — 폭락장에서 오른 종목들이 말해주는 것</h2>
+
+<p>하반기 시작 이틀 만에 코스피에서 1,000포인트가 증발했습니다. 7/1 -2.0%에 이어 7/2 -7.89%, 종가 7,648.09. 양 시장 모두 매도 사이드카가 발동됐고(코스피 올해 30번째, 코스닥 17번째), 개장 몇 분 만에 프로그램 매매가 정지될 정도로 낙폭이 가팔랐어요<span class="citation">[W3]</span>. 낙폭의 대부분은 딱 두 종목이 만들었습니다. 삼성전자 -9.1%, SK하이닉스 -14.6%<span class="citation">[W2]</span>. 이 두 회사의 시총 비중이 코스피의 절반 수준까지 올라와 있어서(작년 말엔 약 1/4), 두 종목이 흔들리면 나머지 900여 개 상장사가 뭘 하든 지수는 끌려갈 수밖에 없는 구조입니다<span class="citation">[W2]</span>. 장비주는 더했어요. 원익IPS -20.5%, 주성엔지니어링 -10.1%.</p>
+
+<p>수급을 보면 그림이 더 선명합니다. 외국인이 코스피에서 4조 4,041억 원을 팔았고 — 무려 10거래일 연속 순매도입니다 — 기관도 2조 716억 원을 던졌는데, 개인이 홀로 6조 2,546억 원을 받아냈어요. 코스닥에서도 외국인 -1,943억, 개인 +5,358억으로 같은 패턴이었고요.</p>
+
+<p>그런데 여기서 재미있는 건, 이 와중에 오른 종목들입니다. TIGER은행 +4.60%, TIGER화장품 +5.78%, 신한지주 +2.85%, 에스엠 +7.1%, 하이브 +4.7%, 농심 +6.2%, 그리고 약 7.8조 원 규모 KDDX 우선협상대상자로 선정된 한화오션 +1.2%까지. 6월 화장품 수출이 +42%로 월간 역대 최대(11.54억 달러)를 찍은 K뷰티에는 오히려 돈이 몰렸죠. 신한투자증권의 표현을 빌리면, 방산·은행·헬스케어가 반등한 이날의 성격은 전면적 Risk-off가 아니라 "AI·반도체 노이즈에 따른 차익매물 + 쏠림 해소"입니다. 미국도 같은 날 반도체만 빠지고 금융·커뮤니케이션은 올랐다는 점에서, 한국만의 위기가 아니라 글로벌 로테이션의 한국식(=고농축 반도체 지수) 버전이었다고 보는 게 정확할 거예요.</p>
+
+<p class="transition">국내가 반도체 쏠림의 대가를 치르는 동안, 간밤 미국에서는 정반대 방향의 뉴스가 나왔습니다. 고용이 '나빠서 좋은' 뉴스요.</p>
+
+<div class="section-no">05 · ISSUE 3</div>
+<h2>5. 고용 쇼크에 다우는 왜 사상 최고가를 썼나 — 워시 연준의 계산</h2>
+
+<p>미국 6월 비농업 고용이 +5.7만 명. 예상치 11.3만 명의 절반입니다<span class="citation">[W4][W5]</span>. 4~5월 수치도 합산 7.4만 명 하향 수정됐어요<span class="citation">[W4]</span>. 그런데 실업률은 4.2%로 오히려 0.1%p 내려갔습니다. iM증권은 이를 "채용도 해고도 없는(No Hire, No Fire) 미묘한 균형"이라고 불렀는데요, 이 조합이 시장엔 뜻밖의 선물이 됐습니다. 케빈 워시 연준 의장이 물가 안정을 최우선에 둔 매파 기조를 유지해온 터라 시장의 걱정은 '추가 인상'이었거든요. 고용이 식으니 인상 명분이 약해지고 — 실제로 연내 인상 확률이 뚝 떨어지면서<span class="citation">[W5]</span> — 7/2 뉴욕증시에서 다우가 594.83포인트(+1.14%) 오른 52,900.07로 사상 최고가를 경신하며 화답했습니다<span class="citation">[W13][W10]</span>. 다만 같은 날 S&amp;P500은 7,483.24로 보합, 나스닥은 반도체가 이틀째 밀리며(SMH -4.5%, 테라다인 -13.6%) 25,832.67(-0.8%)로 마감해, '반도체를 뺀 시장은 강하다'는 로테이션 구도가 하루 더 확인됐어요<span class="citation">[W13]</span>. 워시 의장 본인도 신트라 포럼에서 "최근 4주간 인플레이션 위험이 완화됐다"며 여지를 열어뒀고요.</p>
+
+<p>환율 시장의 반응이 특히 볼 만했습니다. 40년 만의 최저치(162엔대)까지 밀렸던 엔화가 고용 부진 + 일본 당국 개입 추정에 161엔 초반으로 급반등했고, 원/달러도 7/2 서울장에서 4원 내린 1,548.50원으로 마감했어요. 유가는 이란 종전 이후 공급 정상화(호르무즈 통과 물량 일 1,000만 배럴 상회)까지 겹치며 WTI가 $68.58, 4개월래 최저로 내려앉았는데<span class="citation">[W12]</span>, KB증권은 이게 물가 부담을 덜어 한은의 매파 톤까지 눅일 재료로 봅니다 — 한은이 전제한 브렌트 95달러보다 한참 낮으니까요. 다만 국내 채권은 딴 세상입니다. 한은 7월 인상 경계에 국고 3년이 7/1 하루 +9.3bp(YTD +83.9bp) 튀었다가 7/2에야 진정됐어요.</p>
+
+<p class="transition">금리와 유가가 진정 국면이라면, 남은 질문은 두 가지입니다. 반도체 '가격'은 정말 고점인가, 그리고 환율은 왜 안 내려오는가.</p>
+
+<div class="section-no">06 · ISSUE 4</div>
+<h2>6. 수출 1,000억 달러 시대 vs DRAM 고점 논쟁 — 데이터는 아직 강세다</h2>
+
+<p>주가가 -7.89% 빠진 날의 아이러니는, 실물 데이터가 역대급이었다는 점입니다. 6월 한국 수출이 사상 처음 월 1,000억 달러를 넘겼어요(1,022.5억 달러, +70.9% YoY — 1978년 10월 이후 최대 증가율)<span class="citation">[W6][W7]</span>. 독일·중국·미국에 이어 세계 4번째 기록이고, 반도체가 448.2억 달러(+199.5%)로 사상 첫 400억 달러를 돌파했습니다<span class="citation">[W6]</span>. 상반기 반도체 수출(1,924억 달러)이 이미 작년 연간(1,734억 달러)을 넘어섰다는 것도 놀랍죠. 메리츠는 "반도체를 빼도 +19.8%, 수출 회복의 확산"이라며 연간 전망을 또 올렸고, 하나증권은 아예 26년 성장률을 3.3%로 상향했습니다.</p>
+
+<p>가격 데이터도 아직은 상승 쪽입니다. 메리츠 집계 기준 DDR5 16Gb 현물가는 한 달 +10.8%, DDR4 8Gb +8.3%, NAND 64Gb는 +31.0%. 트렌드포스도 DDR5 현물 모멘텀 지속과 DDR4 타이트함의 DDR3 전이를 확인해주고 있어요<span class="citation">[W8]</span>. 다만 대신증권이 짚었듯 6월 DRAM·SSD '수출단가'가 전월 대비 소폭 하락한 게 이번 고점 논쟁의 불씨입니다. 이에 대한 반론은 두껍습니다. NH투자증권은 2027년 HBM 가격 +47.5% 가정 아래 SK하이닉스 목표가를 410만 원으로 올렸고(7/10 나스닥 ADR 상장이 재평가 트리거), KB증권은 AI 투자에서 메모리가 차지하는 비중이 25년 14%에서 27년 50%로 뛴다며 공급부족 해소에 최소 2년을 봅니다. 요컨대 '현물가·계약가는 오르는데 수출단가 믹스만 흔들린' 국면이라, 고점 선언은 이르다는 쪽이 다수설이에요.</p>
+
+<div class="section-no">07 · ISSUE 5</div>
+<h2>7. 그런데 환율은 왜 안 내려올까 — 1,550원의 미스터리</h2>
+
+<p>경상수지 흑자는 사상 최고, 성장률 전망은 3~4%대, 그런데 원/달러는 17년 만의 최고권인 1,550원 언저리입니다<span class="citation">[W9]</span>. 교과서가 안 통하는 이 상황에 증권사 세 곳이 각자 답을 내놨는데, 결론이 묘하게 수렴해요. IBK투자증권은 "환율을 움직이는 건 경상수지가 아니라 금융계정(주식 자금 흐름)"이라며 하반기에도 저점을 높이는 우상향을 봅니다. 교보증권은 범인을 해외 패시브 펀드의 리밸런싱 매도로 지목했어요 — 상반기 무역흑자 1,380억 달러를 외국인 주식 순매도 980억 달러가 상쇄해버렸다는 거죠. 3분기 상단으로 1,600원까지 열어둬야 한다는 경고도 붙였습니다. 한화투자증권은 수출업체와 가계의 '달러 보유 성향 강화'를 짚습니다. 벌어온 달러가 원화로 환전되지 않으니 흑자가 환율을 못 끌어내린다는 논리인데, 상반기 원화가 G20 통화 중 리라 다음으로 약했던 이유를 여기서 찾아요.</p>
+
+<p>어제 외국인이 하루에만 4.4조 원을 팔았다는 걸 떠올리면, 이 논리들은 지금 장세와 정확히 맞물립니다. 외국인 매도 → 환율 상승 → 원화 자산 매력 하락 → 추가 매도의 고리가 끊기려면 결국 반도체 투심 회복이 필요하다는 얘기죠. 단기 재료로는 7/10 SK하이닉스 ADR 상장(달러 유입)과 미 고용 부진발 달러 진정이 하락 쪽, 우리은행이 말하는 '강달러 클라이맥스'가 상승 쪽 리스크입니다.</p>
+
+<p class="transition">마지막으로, 이 모든 논쟁의 판정 일정을 달력에 적어두겠습니다.</p>
+
+<div class="section-no">08 · CALENDAR</div>
+<h2>8. 체크포인트 캘린더 — 판정의 시간표</h2>
+<table>
+<tr><th>일자</th><th>이벤트</th><th>왜 중요한가</th></tr>
+<tr><td><strong>7/3 (금)</strong></td><td>미국 증시 휴장 (독립기념일 관련)</td><td>글로벌 수급 공백 — 국내 반등 시도의 자생력 확인 <span class="citation">[W10]</span></td></tr>
+<tr><td><strong>7/7 (화)</strong></td><td>삼성전자 2Q26 잠정실적 · 스페이스X 나스닥100 편입</td><td>영업이익 컨센서스 85조 원대. AI 수요 의구심 해소의 1차 관문 </td></tr>
+<tr><td>7/9 (목)</td><td>중국 6월 CPI/PPI</td><td>중국 경기·디플레 점검 </td></tr>
+<tr><td><strong>7/10 (금)</strong></td><td>SK하이닉스 ADR 나스닥 상장</td><td>신주 2.5%, 글로벌 밸류에이션 재평가 + 달러 유입(환율 하락 재료) </td></tr>
+<tr><td>7/14 (화)</td><td>미국 6월 CPI</td><td>고용 부진 이후 연준 스탠스 확정 재료 </td></tr>
+<tr><td>7/27~28</td><td>FOMC</td><td>워시 연준의 첫 판정 — 인상 사이클 중단 여부 </td></tr>
+<tr><td>7월 말</td><td>메타 등 M7 2Q 실적 · CapEx 가이던스</td><td>'AI 공급과잉 논쟁'의 최종 판정전 </td></tr>
+</table>
+
+<hr class="section-divider">
+<div class="section-no">09 · REFERENCES</div>
+<h2>9. 참고문헌</h2>
+
+<h3 class="refhead">【웹 검색 자료】</h3>
+<div class="reference-item">[W1] <a href="https://finance.yahoo.com/technology/ai/articles/meta-sell-excess-ai-computing-125201412.html" target="_blank">Meta building cloud business to sell excess AI capacity, Bloomberg News reports</a> — Yahoo Finance (2026.07.01)</div>
+<div class="reference-item">[W2] <a href="https://www.cnbc.com/2026/07/02/samsung-sk-hynix-shares-slide-kospi-tech-selloff-nasdaq.html" target="_blank">Samsung Electronics, SK Hynix shares tumble over 9% as chip rout spreads from Wall Street</a> — CNBC (2026.07.02)</div>
+<div class="reference-item">[W3] <a href="https://finance.yahoo.com/markets/world-indices/articles/kospi-drops-below-8-000-010100412.html" target="_blank">KOSPI Drops Below 8,000, Triggers Yet Another 2026 Trading Halt</a> — Yahoo Finance (2026.07.02)</div>
+<div class="reference-item">[W4] <a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank">Employment Situation Summary — June 2026</a> — 미국 노동통계국 BLS (2026.07.02)</div>
+<div class="reference-item">[W5] <a href="https://www.cnbc.com/2026/07/02/jobs-report-june-2026-.html" target="_blank">U.S. job creation cools in June with payrolls growth of just 57,000; unemployment at 4.2%</a> — CNBC (2026.07.02)</div>
+<div class="reference-item">[W6] <a href="https://www.upi.com/Top_News/World-News/2026/07/01/exports-semiconductors-ai-trade-surplus/5901782949549/" target="_blank">South Korea's monthly exports top $100B for first time</a> — UPI (2026.07.01)</div>
+<div class="reference-item">[W7] <a href="https://www.koreaherald.com/article/10793862" target="_blank">S. Korea's monthly exports hit $100b for 1st time in June</a> — The Korea Herald (2026.07.01)</div>
+<div class="reference-item">[W8] <a href="https://www.trendforce.com/news/2026/06/10/insights-memory-spot-price-update-ddr5-spot-momentum-continues-as-ddr4-tightness-spills-over-to-ddr3/" target="_blank">Memory Spot Price Update: DDR5 Spot Momentum Continues</a> — TrendForce (2026.06)</div>
+<div class="reference-item">[W9] <a href="https://en.fnnews.com/news/202606301622301041" target="_blank">"1550 Won Broken Again Intraday"… Won-Dollar Rate Hits Highest in 17 Years</a> — FN뉴스 (2026.06.30)</div>
+<div class="reference-item">[W10] <a href="https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-2-2026" target="_blank">Stock Market Today (July 2, 2026): Dow closes at all-time high ahead of Independence Day holiday</a> — TheStreet (2026.07.02)</div>
+<div class="reference-item">[W11] <a href="https://fortune.com/2026/07/02/meta-cloud-computing-detour-not-strategy-for-attention/" target="_blank">Meta's cloud compute dreams</a> — Fortune (2026.07.02)</div>
+<div class="reference-item">[W12] <a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank">Crude Oil WTI — Price &amp; Chart</a> — TradingEconomics (2026.07.02 접속)</div>
+<div class="reference-item">[W13] <a href="https://www.cnbc.com/2026/07/01/stock-market-today-live-updates.html" target="_blank">Dow jumps nearly 600 points to record close; Nasdaq slides as chip stocks suffer</a> — CNBC (2026.07.02 마감 집계)</div>
+
+<h3 class="refhead">【금융 데이터】</h3>
+<div class="reference-item">지수·수급·환율·금리 레벨: 상기 증권사 데일리 지표표(우리은행 Daily Forex Live, 키움 KIWOOM DAILY, 하나 '하루에 하나', 부국 KOSDAQ Market Index) 및 Yahoo Finance / TradingEconomics 교차 확인</div>
+<div class="reference-item">DRAM/NAND 현물가 변동률: 메리츠증권 Overnight Tech (DRAMeXchange 계열 집계, 2026.07.01 기준), TrendForce DataTrack</div>
+
+<hr class="section-divider">
+<div class="disclaimer">
+본 자료는 AI·퀀트 리서치 데일리 시황 Agent(daily-market-brief v1.0.0)가 웹 공개 자료를 종합해 작성한 내부 참고용 문서입니다.<br>
+데이터 기준 시점: 한국시장 2026-07-02 종가, 미국시장 2026-07-02 현지 정규장 마감 확정치(SOX 등 일부 보조지표는 7/1), DRAM 현물가 2026-07-01 (본문 각 표기 참조). 작성 원칙: 매 영업일 한국시간 08:30, 미국 마감 확인 및 당일 조간 페이퍼 반영 후 작성.<br>
+본 자료는 투자 참고용이며, 투자에 대한 최종 판단과 책임은 펀드매니저 본인에게 있습니다. 인용된 전망·의견은 각 증권사의 견해로 당사의 공식 의견이 아닙니다.<br>
+Workflow: Triage → Parallel Deep Read(4트랙 서브에이전트) → Web Cross-Check → Synthesis · daily-market-brief SKILL v1.0.0 (2026-07-03).
+</div>
+
+</div>
+</body>
+</html>

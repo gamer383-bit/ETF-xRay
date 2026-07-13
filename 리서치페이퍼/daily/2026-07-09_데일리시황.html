@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-07-09 데일리 시황</title>
+<style>
+:root{
+  --orange:#F58220; --navy:#043B72; --gold:#F0B26B; --sky:#00A9CE;
+  --blue:#0086B8; --lblue:#8DC8E8; --gray:#84888B; --terra:#AE634E; --dorange:#CB6015;
+  --pos:#27AE60; --neg:#E74C3C; --bg:#F8F9FA;
+}
+*{box-sizing:border-box;}
+body{
+  font-family:"KoPub돋움체_Pro Medium","Malgun Gothic","맑은 고딕",sans-serif;
+  margin:0; color:#1a1a1a; background:var(--bg); line-height:1.85; font-size:16px;
+}
+strong,b,th{font-family:"KoPub돋움체_Pro Bold","Malgun Gothic",sans-serif; font-weight:normal; color:var(--navy);}
+.wrap{max-width:920px; margin:0 auto; background:#fff; box-shadow:0 0 24px rgba(0,0,0,.06);}
+.cover{
+  background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 55%,var(--sky) 100%);
+  color:#fff; padding:64px 48px 52px;
+}
+.cover h1{font-size:2.6em; margin:0 0 8px; letter-spacing:-1px; color:#fff;}
+.cover .sub{font-size:1.15em; color:var(--gold); display:block; margin-bottom:24px;}
+.cover .meta{font-size:.9em; opacity:.9; margin-bottom:20px;}
+.cover .hook{font-size:1.05em; background:rgba(255,255,255,.12); padding:16px 20px; border-radius:8px; border-left:4px solid var(--gold);}
+section{padding:34px 48px; border-bottom:1px solid #eee;}
+.section-no{font-size:.8em; color:var(--orange); letter-spacing:2px; margin-bottom:6px; font-family:"KoPub돋움체_Pro Bold",sans-serif;}
+h2{font-size:1.55em; color:var(--navy); margin:2px 0 18px; padding-bottom:10px; border-bottom:3px solid var(--sky);}
+h3{color:var(--dorange); font-size:1.15em; margin-top:26px;}
+p{margin:12px 0;}
+table{width:100%; border-collapse:collapse; margin:18px 0; font-size:.92em;}
+th{background:var(--navy); color:#fff; padding:11px 10px; text-align:center;}
+td{padding:9px 10px; border-bottom:1px solid #e5e5e5; text-align:center;}
+tr:nth-child(even) td{background:#f6f9fc;}
+tr:hover td{background:#eaf4fb;}
+td.l,th.l{text-align:left;}
+.up{color:var(--pos); font-family:"KoPub돋움체_Pro Bold",sans-serif;}
+.dn{color:var(--neg); font-family:"KoPub돋움체_Pro Bold",sans-serif;}
+.citation{display:inline; font-size:.72em; color:var(--blue); vertical-align:super; cursor:pointer; font-weight:bold;}
+.citation:hover{color:var(--neg);}
+.metaphor-box{background:#FFF8E1; border-left:5px solid #FFB300; padding:16px 20px; border-radius:6px; margin:20px 0;}
+.metaphor-box .t{font-family:"KoPub돋움체_Pro Bold",sans-serif; color:var(--dorange); margin-bottom:6px;}
+.glossary-float{background:#eef5fb; border:1px solid var(--lblue); border-radius:8px; padding:16px 20px; margin:20px 0;}
+.glossary-float .t{font-family:"KoPub돋움체_Pro Bold",sans-serif; color:var(--navy); margin-bottom:10px;}
+.glossary-float .g{margin:7px 0; font-size:.9em;}
+.glossary-float .g strong{color:var(--dorange);}
+.transition{font-style:italic; color:var(--gray); margin-top:22px; padding-top:14px; border-top:1px dashed #ccc;}
+.watch{background:linear-gradient(135deg,#043B72 0%,#0086B8 100%); color:#fff; border-radius:10px; padding:20px 24px; margin:18px 0;}
+.watch ol{margin:8px 0 0; padding-left:22px;}
+.watch li{margin:9px 0;}
+.disclaimer{font-size:.8em; color:var(--gray); padding:22px 48px 40px; line-height:1.7;}
+.section-divider{border:none; border-top:2px solid var(--navy); margin:0 48px;}
+.refs{font-size:.86em;} .refs h3{color:var(--navy);} .refs .r{margin:6px 0; padding:4px 0; border-bottom:1px dotted #ddd;}
+.summary-card{background:#f0f6fb; border:1px solid var(--lblue); border-radius:10px; padding:8px 18px; margin:14px 0;}
+svg{max-width:100%; height:auto; display:block; margin:20px auto;}
+.tag{display:inline-block; background:var(--orange); color:#fff; font-size:.72em; padding:2px 9px; border-radius:10px; margin-right:5px; font-family:"KoPub돋움체_Pro Bold",sans-serif;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="cover">
+  <h1>데일리 시황 브리핑</h1>
+  <span class="sub">2026년 7월 9일 (목) · 일간 모드 · 장 개장 전 08:30 발행</span>
+  <div class="meta">작성: daily 시황 agent &nbsp;|&nbsp; 데이터 기준: 간밤 미국·유럽 마감 + 전일(7/8) 아시아 마감</div>
+  <div class="hook">간밤의 키워드는 딱 하나, <strong style="color:#fff">"슈뢰딩거의 호르무즈"</strong>입니다. 트럼프가 이란 휴전을 "끝났다"고 선언하면서 유가는 다시 튀어올랐고, 미 10년물 금리는 전고점 코앞까지 밀려 올라왔죠. 그런데 정작 나스닥은 반도체 반등으로 강보합. 전일 코스피가 -5.35% 폭락한 뒤라, 오늘 우리 시장은 "낙폭과대 반등이냐, 금리·유가 재부담이냐"의 갈림길에 섭니다.</div>
+</div>
+
+<!-- 1 -->
+<section>
+  <div class="section-no">01 · EXECUTIVE SUMMARY</div>
+  <h2>1. 한눈에 보는 오늘 — "혼조 속 반도체만 웃었다"</h2>
+  <p>세 문장으로 압축하면 이렇습니다. 첫째, 미·이란 갈등 재점화로 <strong>WTI가 하루 만에 +6.5% 급등해 배럴당 74.93달러</strong>까지 튀었고<span class="citation">[W2]</span>, 이 여파로 <strong>미 10년물 금리가 4.58%</strong>까지 올라 전고점(5/19, 4.67%) 코앞에 왔습니다<span class="citation">[W2]</span>. 둘째, 그럼에도 뉴욕 증시는 <strong>나스닥 +0.20%로 강보합, 다우는 -1.09%로 부진</strong>한 극단적 혼조였는데, 반도체·메모리주가 반등하며 지수를 떠받쳤죠<span class="citation">[W1]</span><span class="citation">[W8]</span>. 셋째, 전일 <strong>코스피가 무려 -5.35% 폭락(7,246)</strong>한 터라, 오늘 국내 증시는 낙폭 과대에 따른 기술적 반등 기대와 유가·금리 재부담이 팽팽하게 맞섭니다<span class="citation">[W5]</span>.</p>
+
+  <div class="summary-card">
+  <table>
+    <tr><th class="l">지표</th><th>종가</th><th>등락</th><th class="l">한 줄 코멘트</th></tr>
+    <tr><td class="l">S&P 500</td><td>7,482.71</td><td class="dn">-0.28%</td><td class="l">에너지·금융 약세, 기술주 방어</td></tr>
+    <tr><td class="l">나스닥</td><td>25,870.65</td><td class="up">+0.20%</td><td class="l">반도체 반등이 지수 견인</td></tr>
+    <tr><td class="l">다우</td><td>52,348.39</td><td class="dn">-1.09%</td><td class="l">경기민감주 차익실현</td></tr>
+    <tr><td class="l">WTI 유가</td><td>$74.93</td><td class="up">+6.45%</td><td class="l">호르무즈 재긴장, 공급 우려</td></tr>
+    <tr><td class="l">미 10년물</td><td>4.58%</td><td class="dn">▲ 급등</td><td class="l">유가발 인플레 우려 반영</td></tr>
+    <tr><td class="l">코스피(전일)</td><td>7,246.79</td><td class="dn">-5.35%</td><td class="l">반도체 노이즈+유가 이중 충격</td></tr>
+  </table>
+  </div>
+  <p class="transition">그럼 간밤 뉴욕과 유럽에서 정확히 무슨 일이 있었는지, 시장을 흔든 진앙지부터 들여다보겠습니다.</p>
+</section>
+
+<!-- 2 -->
+<section>
+  <div class="section-no">02 · US &amp; EUROPE</div>
+  <h2>2. 간밤 글로벌 마켓 — "유가는 위로, 금리도 위로, 그런데 증시는 제각각"</h2>
+  <p>어제 뉴욕 시장을 한 마디로 표현하면 "따로국밥"이었습니다. 왜 이렇게 갈렸을까요? 트럼프 대통령이 이란과의 양해각서(MOU)가 "끝났다(over)"고 선언하면서, 시장은 두 개의 상반된 힘에 동시에 붙잡혔거든요<span class="citation">[W8]</span>. 한쪽에서는 유가 급등 → 인플레이션 재점화 → 금리 상승이라는 <strong>매크로 악재</strong>가, 다른 한쪽에서는 삼성전자 어닝 서프라이즈 이후 <strong>메모리 반도체 반등</strong>이라는 개별 호재가 맞부딪힌 겁니다. 그 결과 경기민감주 중심의 다우는 -1.09% 밀린 반면, 반도체 비중이 큰 나스닥은 +0.20%로 오히려 올랐죠<span class="citation">[W1]</span>.</p>
+
+  <div class="metaphor-box">
+    <div class="t">💡 쉽게 이해하기 — "시소 위의 두 아이"</div>
+    <p>지금 시장은 시소 같습니다. 한쪽엔 "유가·금리"라는 무거운 아이가, 반대쪽엔 "AI 반도체 실적"이라는 아이가 앉아 있죠. 어제는 두 아이 몸무게가 얼추 비슷해서 시소가 수평(혼조)에 머물렀습니다. 오늘 어느 쪽이 살을 더 찌우느냐(유가가 더 오르나 vs 실적이 더 좋나)에 따라 시소가 확 기울 겁니다.</p>
+  </div>
+
+  <table>
+    <tr><th class="l">권역 / 지수</th><th>종가</th><th>등락률</th><th class="l">동인</th></tr>
+    <tr><td class="l">🇺🇸 S&P 500</td><td>7,482.71</td><td class="dn">-0.28%</td><td class="l">에너지·은행 약세<span class="citation">[W1]</span></td></tr>
+    <tr><td class="l">🇺🇸 나스닥</td><td>25,870.65</td><td class="up">+0.20%</td><td class="l">필라델피아 반도체지수 반등</td></tr>
+    <tr><td class="l">🇺🇸 다우</td><td>52,348.39</td><td class="dn">-1.09%</td><td class="l">경기민감·산업재 부진<span class="citation">[W1]</span></td></tr>
+    <tr><td class="l">🇺🇸 미 10년물</td><td>4.58%</td><td class="dn">▲</td><td class="l">유가발 물가 우려<span class="citation">[W2]</span></td></tr>
+    <tr><td class="l">🇪🇺 STOXX 600</td><td>약 -2%</td><td class="dn">-2.0%</td><td class="l">중동 리스크 재부각<span class="citation">[W6]</span></td></tr>
+    <tr><td class="l">🇪🇺 오일&가스 섹터</td><td>—</td><td class="up">+1.9%</td><td class="l">유가 급등 수혜<span class="citation">[W6]</span></td></tr>
+    <tr><td class="l">🇪🇺 자동차 / 은행</td><td>—</td><td class="dn">-1.6% / -1.3%</td><td class="l">유가·경기 민감 업종 타격<span class="citation">[W6]</span></td></tr>
+  </table>
+  <p>유럽은 방향이 훨씬 선명했습니다. 범유럽 STOXX 600이 약 2% 급락했는데, 거의 모든 업종이 하락한 가운데 오직 <strong>오일&가스 섹터만 +1.9%로 홀로 상승</strong>했어요<span class="citation">[W6]</span>. 유가 민감 업종인 자동차(-1.6%)와 은행(-1.3%)이 낙폭을 키웠고요. 중동 긴장이 그대로 "위험자산 회피(리스크오프)"로 번진 전형적인 하루였습니다.</p>
+
+  <div class="glossary-float">
+    <div class="t">📖 알아두면 좋은 용어</div>
+    <div class="g"><strong>호르무즈 해협</strong><span> — 전 세계 원유의 약 20%가 지나는 좁은 바닷길. 여기가 막히면 유가가 즉시 튄다.</span></div>
+    <div class="g"><strong>리스크오프</strong><span> — 투자자들이 주식 같은 위험자산을 팔고 국채·달러·금 같은 안전자산으로 도망가는 국면.</span></div>
+    <div class="g"><strong>필라델피아 반도체지수(SOX)</strong><span> — 미국 대표 반도체 30개 종목 지수. 국내 반도체 투심의 선행 지표.</span></div>
+  </div>
+  <p class="transition">뉴욕과 유럽이 유가에 휘청인 사이, 우리보다 먼저 문을 연 아시아 시장은 어땠을까요? 특히 어제 코스피의 대폭락 스토리부터 이어갑니다.</p>
+</section>
+
+<!-- 3 -->
+<section>
+  <div class="section-no">03 · ASIA CLOSE</div>
+  <h2>3. 아시아 마감 리뷰 — "코스피 -5.35%, 하루 만에 8,000선을 잃다"</h2>
+  <p>어제 아시아는 그야말로 아수라장이었습니다. 가장 충격적이었던 건 우리 시장이죠. <strong>코스피가 하루에 409.52포인트, -5.35% 폭락한 7,246.79</strong>로 마감했습니다<span class="citation">[W5]</span>. 코스닥도 -5.56%(785.0)로 900선은 물론 800선까지 위협받았고요. 무슨 일이 있었던 걸까요? 원인은 두 겹입니다. 첫째, DRAM 수출단가 하락과 메타발 빅테크 CapEx 과잉투자 우려로 반도체 대형주가 흔들렸고, 둘째, 여기에 유가 급등이라는 매크로 악재가 겹치면서 투매가 쏟아진 거죠.</p>
+
+  <div class="metaphor-box">
+    <div class="t">💡 쉽게 이해하기 — "환율과 외국인의 엇갈린 신호"</div>
+    <p>재미있는 건 수급입니다. 그동안 외국인은 6월 18일 이후 14거래일 연속 팔았고, 특히 7일 하루에만 <strong>3조 3,853억 원</strong>이라는 기록적 순매도를 던졌어요<span class="citation">[W5]</span>. 그런데 어제(8일)는 코스피에서 오히려 +3,311억 원 순매수로 방향을 틀었습니다. 여기에 원·달러 환율까지 29.7원 급락한 1,498.5원. 환율 급락(원화 강세)은 보통 외국인 복귀의 신호탄이거든요. "팔 만큼 팔았나?"라는 질문이 나오는 대목입니다.</p>
+  </div>
+
+  <table>
+    <tr><th class="l">지수 / 지표</th><th>종가</th><th>등락률</th><th class="l">비고</th></tr>
+    <tr><td class="l">🇰🇷 코스피(7/8)</td><td>7,246.79</td><td class="dn">-5.35%</td><td class="l">▼409.52p, 8,000선 붕괴<span class="citation">[W5]</span></td></tr>
+    <tr><td class="l">🇰🇷 코스닥(7/8)</td><td>785.0</td><td class="dn">-5.56%</td><td class="l">▼46.23p<span class="citation">[W5]</span></td></tr>
+    <tr><td class="l">🇰🇷 원·달러</td><td>1,498.5</td><td class="up">-29.7원</td><td class="l">원화 강세(외인 복귀 기대)<span class="citation">[W5]</span></td></tr>
+    <tr><td class="l">🇰🇷 외국인(코스피)</td><td>+3,311억</td><td class="up">순매수</td><td class="l">14일 만에 매수 전환<span class="citation">[W5]</span></td></tr>
+    <tr><td class="l">🇯🇵 닛케이225</td><td>66,819.05</td><td class="dn">-2.11%</td><td class="l">엔·금리 부담<span class="citation">[W4]</span></td></tr>
+    <tr><td class="l">🇯🇵 토픽스</td><td>4,006.43</td><td class="dn">-1.37%</td><td class="l">BOJ 인상 경계<span class="citation">[W4]</span></td></tr>
+    <tr><td class="l">🇨🇳 상해종합</td><td>3,970.88</td><td class="dn">-0.49%</td><td class="l">CSI300 -1%<span class="citation">[W4]</span></td></tr>
+    <tr><td class="l">🇭🇰 항셍</td><td>24,199.46</td><td class="up">+2.99%</td><td class="l">칩·AI 랠리로 홀로 강세<span class="citation">[W4]</span></td></tr>
+  </table>
+  <p>일본은 닛케이가 -2.11% 밀렸는데, BOJ의 6월 금리인상(정책금리 1.0%) 이후 추가 인상 경계감이 계속 부담을 주고 있습니다. 반면 홍콩 항셍은 +2.99%로 아시아에서 유일하게 크게 웃었는데, 반도체·AI주 반등이 이끌었죠. 같은 반도체인데 한국은 폭락하고 홍콩은 급등한, 참 얄궂은 하루였습니다.</p>
+  <p>국내 반도체 투심의 바로미터인 대만도 참고할 만합니다. 전일 1,000포인트 넘게 밀렸던 <strong>대만 가권지수(TAIEX)가 +0.56%(45,734)로 반등</strong>했는데, 막판 매수세로 <strong>TSMC가 지수를 떠받쳤습니다</strong>(TSM ADR 436.59달러, 전일 대비 +0.9%)<span class="citation">[W12]</span>. 7월 16일 TSMC 투자자 컨퍼런스를 앞두고 "긍정적 가이던스"에 대한 기대가 살아 있다는 점은, 삼성·SK하이닉스 등 국내 반도체 밸류체인에도 우호적인 신호입니다.</p>
+  <p class="transition">이 모든 혼란의 진원지는 결국 "유가"였습니다. 원자재·환율·크립토 시장이 어떻게 반응했는지 짚어보죠.</p>
+</section>
+
+<!-- 4 -->
+<section>
+  <div class="section-no">04 · COMMODITIES &amp; FX</div>
+  <h2>4. 원자재·환율·크립토 — "유가만 빨간불, 금·비트코인은 뒷걸음"</h2>
+  <p>어제 원자재 시장의 주인공은 단연 유가였습니다. WTI가 하루 만에 +6.45% 급등한 74.93달러, 브렌트유는 +5.2% 오른 78.02달러로 마감했죠<span class="citation">[W2]</span><span class="citation">[W3]</span>. 불과 며칠 전 68달러대까지 내려갔던 유가가 순식간에 되돌려진 겁니다. 흥미로운 건 금값이었어요. 보통 지정학 위기엔 금이 오르는데, 어제는 달러 강세(DXY 101.18)와 금리 급등에 눌려 <strong>금이 오히려 -0.75% 하락한 4,074달러</strong>였습니다<span class="citation">[W2]</span>. "안전자산 금 vs 강달러·고금리"의 힘겨루기에서 후자가 이긴 셈이죠.</p>
+
+  <table>
+    <tr><th class="l">자산</th><th>가격</th><th>등락</th><th class="l">코멘트</th></tr>
+    <tr><td class="l">WTI 원유</td><td>$74.93</td><td class="up">+6.45%</td><td class="l">호르무즈 공급 차질 우려<span class="citation">[W2]</span></td></tr>
+    <tr><td class="l">브렌트유</td><td>$78.02</td><td class="up">+5.2%</td><td class="l">종전협상 결렬 선언<span class="citation">[W3]</span></td></tr>
+    <tr><td class="l">금(현물)</td><td>$4,074</td><td class="dn">-0.75%</td><td class="l">강달러·고금리에 눌림<span class="citation">[W2]</span></td></tr>
+    <tr><td class="l">달러인덱스(DXY)</td><td>101.18</td><td class="up">▲</td><td class="l">7/2 이후 최고<span class="citation">[W2]</span></td></tr>
+    <tr><td class="l">구리(근월)</td><td>약 $6.19/lb</td><td class="dn">보합~약세</td><td class="l">경기 둔화 경계<span class="citation">[W9]</span></td></tr>
+    <tr><td class="l">비트코인</td><td>약 $62,084</td><td class="dn">약세</td><td class="l">리스크오프에 위험자산 위축<span class="citation">[W9]</span></td></tr>
+    <tr><td class="l">VIX(S&P500)</td><td>16.90</td><td class="up">+4.77%</td><td class="l">지정학 우려에 소폭 상승, 절대레벨은 여전히 낮음<span class="citation">[W11]</span></td></tr>
+  </table>
+  <p>여기서 한 가지 짚고 넘어갈 게 있습니다. 미국 <strong>VIX(공포지수)는 16.90으로, 전일 대비 +4.77% 오르긴 했지만 절대 레벨은 여전히 낮은 편</strong>입니다<span class="citation">[W11]</span>. 코스피가 -5%대로 폭락한 것과는 사뭇 다른 온도차죠? 이건 이번 충격이 <strong>미국발 글로벌 패닉이라기보다, 유가·금리 그리고 한국 반도체 수급에 집중된 "국지적" 성격</strong>임을 시사합니다. 만약 이게 진짜 시스템 리스크였다면 미국 VIX가 20을 훌쩍 넘겼을 테니까요. 뒤집어 보면, 국내 낙폭이 과대했을 가능성도 함께 열려 있다는 뜻입니다.</p>
+
+  <!-- SVG: 유가 vs 금리 -->
+  <svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="640" height="210" fill="#F8F9FA" rx="8"/>
+    <text x="320" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#043B72">🛢️ 유가가 오르니, 금리도 따라 오른다</text>
+    <line x1="60" y1="170" x2="600" y2="170" stroke="#84888B" stroke-width="2"/>
+    <!-- oil bar -->
+    <rect x="120" y="70" width="80" height="100" fill="#F58220" rx="4"/>
+    <text x="160" y="60" text-anchor="middle" font-size="12" fill="#CB6015" font-weight="bold">WTI +6.45%</text>
+    <text x="160" y="188" text-anchor="middle" font-size="11" fill="#333">$68→$74.93</text>
+    <!-- yield bar -->
+    <rect x="280" y="95" width="80" height="75" fill="#E74C3C" rx="4"/>
+    <text x="320" y="85" text-anchor="middle" font-size="12" fill="#E74C3C" font-weight="bold">미 10Y 4.58%</text>
+    <text x="320" y="188" text-anchor="middle" font-size="11" fill="#333">4.3%→4.58%</text>
+    <!-- gold bar -->
+    <rect x="440" y="140" width="80" height="30" fill="#F0B26B" rx="4"/>
+    <text x="480" y="130" text-anchor="middle" font-size="12" fill="#AE634E" font-weight="bold">금 -0.75%</text>
+    <text x="480" y="188" text-anchor="middle" font-size="11" fill="#333">강달러에 눌림</text>
+    <text x="320" y="205" text-anchor="middle" font-size="10" fill="#84888B">유가↑ → 인플레 기대↑ → 금리↑ → 금·위험자산 압박 (2026.7.8 종가 기준)</text>
+  </svg>
+  <p class="transition">이 가격 변화들의 배경엔 몇 개의 굵직한 뉴스가 있었습니다. 시장을 실제로 움직인 헤드라인을 영향도 순으로 정리했습니다.</p>
+</section>
+
+<!-- 5 -->
+<section>
+  <div class="section-no">05 · TOP NEWS</div>
+  <h2>5. 간밤 주요 뉴스 Top 5 — "정치가 시장을 흔든 밤"</h2>
+  <p><span class="tag">1</span><strong>트럼프 "이란 휴전 끝났다" 선언, 유가 재급등.</strong> 미군이 호르무즈 해협 상선 공격에 대응해 이틀째 이란을 공습했고, 트럼프가 MOU 종료를 공식화했습니다<span class="citation">[W8]</span>. → <em>시장 의미: 중동 리스크 프리미엄이 유가에 다시 붙었다는 신호. 다만 트럼프가 "전쟁 재개는 없다"며 협상 여지를 남겨 발작적 패닉까진 가지 않음.</em></p>
+  <p><span class="tag">2</span><strong>6월 FOMC 의사록 공개 — "인상이냐 인하냐" 내분.</strong> 연준이 중립적 관망 스탠스로 이동한 가운데, 일부 위원은 물가 상방 리스크를 이유로 금리 인상까지 거론했습니다<span class="citation">[W8]</span>. → <em>시장 의미: 유가발 인플레와 겹치며 "연내 인하 기대"가 후퇴. 10년물 금리 상승의 직접 배경.</em></p>
+  <p><span class="tag">3</span><strong>삼성전자 2분기 잠정실적 발표(7/7 야간).</strong> 메모리 슈퍼사이클 기대가 실적으로 확인되며 시장 눈높이를 상회했다는 평가가 이어졌습니다<span class="citation">[W10]</span>. → <em>시장 의미: 어제 필라델피아 반도체지수·홍콩 칩주 반등의 근거. 국내 반도체 낙폭과대 반등의 트리거가 될 수 있음.</em></p>
+  <p><span class="tag">4</span><strong>EIA 7월 STEO — 유가 전망치 대폭 하향.</strong> 미 에너지정보청이 호르무즈 재개방·중동 공급 회복을 전제로 올해 WTI 전망을 76달러로 낮췄습니다. → <em>시장 의미: 중장기 유가 하향 안정 시나리오는 유효하나, 협상 시한(60일)까진 "과도한 낙관 경계"라는 게 증권가 시각.</em></p>
+  <p><span class="tag">5</span><strong>원·달러 29.7원 급락한 1,498.5원.</strong> SK하이닉스 ADR 상장을 앞둔 달러 공급 확대 기대가 환율 급락을 이끌었습니다<span class="citation">[W5]</span>. → <em>시장 의미: 유가 급등에도 원화가 강세를 보인 건 국내 증시 수급엔 긍정적. 외국인 복귀 여력 확대.</em></p>
+  <p class="transition">뉴스가 던진 물음표들은 오늘·이번 주 발표될 지표들이 답을 줄 겁니다. 캘린더를 확인하죠.</p>
+</section>
+
+<!-- 6 -->
+<section>
+  <div class="section-no">06 · CALENDAR</div>
+  <h2>6. 금일 발표 예정 & 주요 일정 — "고용과 국채 입찰을 보라"</h2>
+  <p>오늘 밤 미국에서 챙겨야 할 지표는 <strong>주간 신규 실업수당 청구건수(한국시간 밤 9시 30분)</strong>입니다. 최근 노동시장 둔화 신호가 나오는 국면이라, 이 숫자가 예상보다 높게 나오면 "금리 인하 기대"가 되살아나며 금리·달러를 눌러줄 수 있어요<span class="citation">[W7]</span>. 또 하나, 밤 새벽 <strong>미 재무부의 300억 달러 규모 30년물 국채 입찰</strong>이 예정돼 있는데, 유가발 금리 상승 국면에서 응찰 수요가 약하면 장기금리에 추가 상방 압력이 될 수 있습니다<span class="citation">[W7]</span>.</p>
+  <table>
+    <tr><th>시각(KST)</th><th class="l">이벤트</th><th>중요도</th><th class="l">체크포인트</th></tr>
+    <tr><td>21:30</td><td class="l">🇺🇸 주간 신규 실업수당 청구</td><td>★★★</td><td class="l">노동시장 둔화 여부</td></tr>
+    <tr><td>23:00</td><td class="l">🇺🇸 6월 기존주택판매</td><td>★★</td><td class="l">고금리 주택수요 영향</td></tr>
+    <tr><td>02:00(익일)</td><td class="l">🇺🇸 30년물 국채 입찰 $22B*</td><td>★★★</td><td class="l">장기금리 방향타</td></tr>
+    <tr><td>장중</td><td class="l">🇺🇸 실적: 펩시코(PEP) 등</td><td>★★</td><td class="l">소비재 수요 가늠자</td></tr>
+    <tr><td>—</td><td class="l">🇰🇷 2분기 실적시즌 본격화</td><td>★★★</td><td class="l">반도체·금융주 프리뷰</td></tr>
+  </table>
+  <p style="font-size:.82em;color:#84888B">* 입찰 규모는 발표 기준 상이 보도 존재(약 22억~300억 달러 범위), 확정치 재확인 권장<span class="citation">[W7]</span>.</p>
+  <p>국내에선 2분기 실적시즌이 본격 개막합니다. 증권가는 이번 분기 <strong>실적이 담보하는 종목</strong>에 주목하라고 조언하는데, 특히 금융지주(한국금융지주 등)의 견조한 이익과 반도체 밸류체인의 이익 상향이 키워드입니다.</p>
+  <div class="glossary-float">
+    <div class="t">📖 알아두면 좋은 용어</div>
+    <div class="g"><strong>STEO</strong><span> — 미 에너지정보청(EIA)이 매월 내는 단기 에너지 전망. 유가 컨센서스의 기준점.</span></div>
+    <div class="g"><strong>12mf EPS</strong><span> — 향후 12개월 예상 주당순이익. 이게 오르면 "실적이 좋아진다"는 뜻.</span></div>
+    <div class="g"><strong>국채 입찰</strong><span> — 정부가 돈을 빌리려 국채를 파는 경매. 인기가 없으면 금리가 오른다.</span></div>
+  </div>
+  <p class="transition">지표 캘린더를 머리에 넣었으니, 이제 이 모든 흐름이 오늘 우리 증시와 테마에 어떻게 파급될지로 마무리하겠습니다.</p>
+</section>
+
+<!-- 7 -->
+<section>
+  <div class="section-no">07 · THEMES &amp; IMPACT</div>
+  <h2>7. 시장 전반 &amp; 테마 영향 — "AI, 돌고 돌아 결국 실적"</h2>
+  <p>큰 그림부터요. 지금 시장을 지배하는 두 축은 <strong>유가(→금리)</strong>와 <strong>AI 반도체 실적</strong>입니다. 유가가 오르면 금리가 오르고, 금리가 오르면 성장주·고밸류주가 눌립니다. 반대로 반도체 실적이 확인되면 낙폭 컸던 국내 대형주가 반등하죠. 어제 뉴욕이 혼조로 끝난 건 이 두 힘이 정확히 상쇄됐기 때문입니다. 증권가의 진단도 비슷합니다 — <strong>"AI는 흔들림을 실적으로 증명할 시간"</strong>이라는 거죠.</p>
+
+  <h3>강했던 테마 — 메모리·기판/MLCC 쇼티지</h3>
+  <p>지난주 반도체 노이즈(DRAM 수출단가 -1.7%, 메타 CapEx 우려) 속에서도, 2분기 실적 시즌을 앞두고 <strong>12개월 예상 EPS 상향이 가장 두드러진 테마는 AI</strong>였습니다. 특히 메모리/스토리지(+18.95%), 기판/MLCC/전자부품(+13.43%), 데이터센터 인프라(+8.11%)가 이익 상향을 주도했죠. 삼성전자·SK하이닉스가 각각 2,100조·1,100조 원의 초대형 반도체 투자를 발표하면서 장비주가 신고가를 찍었고, 병목이 지속되는 <strong>실리콘 웨이퍼·MLCC로 강세가 옮겨붙는</strong> 순환매가 나타났습니다. 국내 연관주로는 심텍·티에스이·유진테크 등 후공정·소재주가 직접 수혜권입니다.</p>
+
+  <h3>방어적으로 강했던 테마 — 경기방어주·에너지</h3>
+  <p>변동성 장세에서 미국 건강관리·금융·리츠, 일본 금융 같은 경기 방어주가 신고가를 쏟아냈습니다. 여기에 어제는 유가 급등으로 <strong>에너지·정유주가 글로벌 전반에서 홀로 강세</strong>였고요<span class="citation">[W6]</span>. 국내에서도 정유·조선·방산처럼 유가·지정학 수혜 섹터가 상대적 관심을 받을 수 있습니다.</p>
+
+  <!-- SVG: 파급 경로 -->
+  <svg viewBox="0 0 640 200" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="640" height="200" fill="#F8F9FA" rx="8"/>
+    <text x="320" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#043B72">🔗 오늘 국내 증시 파급 경로</text>
+    <rect x="30" y="50" width="130" height="46" rx="8" fill="#043B72"/>
+    <text x="95" y="70" text-anchor="middle" font-size="11" fill="#fff">유가 급등</text>
+    <text x="95" y="86" text-anchor="middle" font-size="10" fill="#8DC8E8">WTI +6.5%</text>
+    <rect x="30" y="118" width="130" height="46" rx="8" fill="#0086B8"/>
+    <text x="95" y="138" text-anchor="middle" font-size="11" fill="#fff">삼성 실적 서프</text>
+    <text x="95" y="154" text-anchor="middle" font-size="10" fill="#8DC8E8">메모리 반등</text>
+    <path d="M160 73 L250 73" stroke="#E74C3C" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M160 141 L250 141" stroke="#27AE60" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="250" y="50" width="150" height="46" rx="8" fill="#CB6015"/>
+    <text x="325" y="70" text-anchor="middle" font-size="11" fill="#fff">금리·달러 부담</text>
+    <text x="325" y="86" text-anchor="middle" font-size="10" fill="#F0B26B">성장주 압박(−)</text>
+    <rect x="250" y="118" width="150" height="46" rx="8" fill="#27AE60"/>
+    <text x="325" y="138" text-anchor="middle" font-size="11" fill="#fff">반도체 낙폭과대</text>
+    <text x="325" y="154" text-anchor="middle" font-size="10" fill="#eafaf0">기술적 반등(+)</text>
+    <path d="M400 73 L470 100" stroke="#84888B" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M400 141 L470 110" stroke="#84888B" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="470" y="80" width="145" height="50" rx="8" fill="#F58220"/>
+    <text x="542" y="100" text-anchor="middle" font-size="11" fill="#fff">코스피 방향</text>
+    <text x="542" y="117" text-anchor="middle" font-size="10" fill="#fff">반등 vs 재부담 줄다리기</text>
+    <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#84888B"/></marker></defs>
+  </svg>
+
+  <div class="watch">
+    <div style="font-family:'KoPub돋움체_Pro Bold',sans-serif;font-size:1.1em;">🎯 금일 한국 증시 관전 포인트</div>
+    <ol>
+      <li><strong>낙폭과대 반등 vs 추가 하락</strong> — 전일 -5.35% 폭락 뒤 기술적 반등이 나올지, 유가·금리 재부담이 이길지가 최대 관전 포인트<span class="citation">[W5]</span>.</li>
+      <li><strong>외국인 수급 연속성</strong> — 14일 만에 순매수 전환(+3,311억)이 하루짜리인지, 원화 강세와 함께 추세가 될지 확인<span class="citation">[W5]</span>.</li>
+      <li><strong>반도체 반등 지속력</strong> — 간밤 필라델피아 반도체지수·홍콩 칩주 반등이 삼성·하이닉스로 이어질지<span class="citation">[W4]</span>.</li>
+      <li><strong>유가·금리 레벨</strong> — 미 10년물 4.58%가 전고점(4.67%)을 넘어서면 위험자산 전반에 재차 하방 압력.</li>
+      <li><strong>에너지·방산 vs 성장주</strong> — 유가 수혜 섹터(정유·조선·방산)와 금리 눌린 성장주 간 온도차 주목<span class="citation">[W6]</span>.</li>
+    </ol>
+  </div>
+  <p class="transition">이상으로 오늘의 시장 그림을 마칩니다. 근거로 삼은 증권사 리포트와 웹 데이터 출처는 아래에 정리했습니다.</p>
+</section>
+
+<!-- 8 -->
+<section class="refs">
+  <div class="section-no">08 · REFERENCES</div>
+  <h2>8. 참고문헌</h2>
+  <h3>【웹 검색 자료】</h3>
+  <div class="r">[W1] <a href="https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-8-2026" target="_blank">Stock Market Today (July 8, 2026)</a> — TheStreet</div>
+  <div class="r">[W2] <a href="https://www.kitco.com/news/article/2026-07-08/gold-slides-fed-minutes-hormuz-oil-spike-lift-yields-kitco-pm-report" target="_blank">Gold slides as Fed minutes, Hormuz oil spike lift yields</a> — Kitco (2026.07.08)</div>
+  <div class="r">[W3] <a href="https://finance.yahoo.com/markets/stocks/articles/trump-ends-iran-ceasefire-dow-112700183.html" target="_blank">Stocks drop, oil jumps as Trump says Iran ceasefire is 'over'</a> — Yahoo Finance</div>
+  <div class="r">[W4] <a href="https://www.brecorder.com/news/40429048/china-hong-kong-stocks-gain-as-chip-ai-rally-lead-rebound" target="_blank">China, HK stocks gain as chip, AI rally lead rebound</a> / <a href="https://armenpress.am/en/article/1255085" target="_blank">Asian Stocks 08-07-26</a></div>
+  <div class="r">[W5] <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=272692" target="_blank">코스피 7,200선 붕괴 조짐…환율 1,498.5원</a> — Businesskorea / <a href="https://m.news.nate.com/view/20260708n26661" target="_blank">네이트뉴스</a></div>
+  <div class="r">[W6] <a href="https://money.usnews.com/investing/news/articles/2026-07-08/european-shares-fall-as-middle-east-tensions-unsettle-investors" target="_blank">European Shares Fall as Middle East Tensions Unsettle Investors</a> — US News (2026.07.08)</div>
+  <div class="r">[W7] <a href="https://us.econoday.com/" target="_blank">2026 Economic Calendar (July 9)</a> — Econoday / <a href="https://investrade.com/weekly-event-calendar-07-09-2026-07-13-2026/" target="_blank">Investrade Weekly Calendar</a></div>
+  <div class="r">[W8] <a href="https://www.tradingkey.com/analysis/economic/central-banks/262018366-fed-minutes-june-2026-fomc-rate-inflation-risk-tradingkey" target="_blank">FOMC Minutes: Fed Shifts to Wait-and-See</a> — TradingKey / <a href="https://www.cnbc.com/2026/07/08/fed-minutes-june-2026-.html" target="_blank">CNBC</a></div>
+  <div class="r">[W9] <a href="https://fortune.com/article/price-of-bitcoin-07-08-2026/" target="_blank">Bitcoin price July 8, 2026</a> — Fortune / <a href="https://tradingeconomics.com/commodity/copper" target="_blank">Copper</a> — TradingEconomics</div>
+  <div class="r">[W10] <a href="https://www.mt.co.kr/amp/stock/2026/07/07/2026070711095247435" target="_blank">삼성전자 2분기 잠정실적 관련 보도</a> — 머니투데이 (2026.07.07)</div>
+  <div class="r">[W11] <a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank">CBOE Volatility Index (VIX) — 16.90, 2026-07-08</a> — FRED / <a href="https://finance.yahoo.com/quote/%5EVIX/history/" target="_blank">Yahoo Finance</a></div>
+  <div class="r">[W12] <a href="https://focustaiwan.tw/business/202607080015" target="_blank">Taiwan shares end up on technical rebound led by TSMC (TAIEX 45,734)</a> — Focus Taiwan / <a href="https://finance.yahoo.com/quote/TSM/" target="_blank">TSM ADR</a></div>
+  <h3>【금융 데이터】</h3>
+  <div class="r">Investing.com (지수·금리·유가·환율 과거 데이터), TradingEconomics(지수·원자재), CBOE(VIX), Yahoo Finance(글로벌 지수)</div>
+</section>
+
+<hr class="section-divider">
+<div class="disclaimer">
+  <strong>작성</strong>: daily 시황 agent (자동 생성 마켓 브리핑)<br>
+  <strong>데이터 시점</strong>: 미국·유럽 2026-07-08 마감 / 아시아·한국 2026-07-08 마감 / 원자재·환율 2026-07-08 종가 기준. 일부 수치는 장중·보도 시점에 따라 소폭 상이할 수 있어 개장 전 재확인 권장.<br>
+  <strong>투자 책임</strong>: 본 자료는 정보 제공 목적의 참고용이며, 투자의 최종 판단과 책임은 이용자(펀드매니저) 본인에게 있습니다.<br>
+  <strong>Workflow</strong>: market-brief v1.0.0 · 일간 모드 (2026-07-09 Thursday)
+</div>
+
+</div>
+</body>
+</html>
